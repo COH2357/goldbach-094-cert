@@ -1,6 +1,6 @@
 # 文件清单（MANIFEST）
 
-生成时间：2026-12-01 17:29:57
+生成时间：2026-12-01 17:57:35
 
 | 路径 | 大小(字节) | SHA-256(前16) |
 |---|---:|---|
@@ -13,7 +13,6 @@
 | `NOTICE.md` | 2245 | `410ccdf4792a42b7` |
 | `ONE-PAGER.md` | 2952 | `8ce3ad99c9110d64` |
 | `README.md` | 10605 | `729911b546428f3c` |
-| `__m.log` | 0 | `e3b0c44298fc1c14` |
 | `01-literature/README.md` | 2277 | `26ca28c5abbcffc6` |
 | `02-external-reports/Gemini_report1_2026-11-30_0.94-wall-analysis.md` | 9491 | `8caf46918cb9d0ea` |
 | `02-external-reports/Gemini_report2_2026-12-01_cert-zeros-followup.md` | 8965 | `21040f989422c692` |
@@ -108,7 +107,7 @@
 | `05-prompts/certprompt.md` | 16009 | `f883d7c8af3a656d` |
 | `06-lean-assets/README.md` | 1471 | `daf697d46d4de472` |
 | `06-lean-assets/module-statements_2026-12-01.txt` | 318501 | `aba087abad081bd9` |
-| `06-lean-assets/tool-module-requirements.md` | 3149 | `b44a9fc62b1ff5f1` |
+| `06-lean-assets/tool-module-requirements.md` | 4280 | `b28c7a1386543d12` |
 | `06-lean-assets/verified-imports-key-modules.txt` | 1647 | `98dca82489030fb3` |
 | `06-lean-assets/verified-imports_2026-12-01.json` | 736964 | `9b71cabc30898d20` |
 | `06-lean-assets/wall-tasks-stats_2026-12-01.txt` | 19752 | `9dcd87a7f8971813` |

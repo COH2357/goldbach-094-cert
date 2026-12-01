@@ -38,3 +38,12 @@ PR 必须：
 - 2026-12-01 17:25 已删除 `research/notes/mertens-rh-limit.md`，PR 现为单文件（`lean/Conjectures/Goldbach/MertensRHLimit.lean`，897 行）；
 - advisory 仍红：因为 `MertensRHLimit` 没有已发布 gap（且 `seed_verified_imports.py` 也要求 gap+ACCEPTED 才会索引）；
 - 结论：**需要维护者注册一个工具 gap 才能“彻底解决”**；这是平台机制，不是 PR 内容问题。
+
+## 6. 2026-12-01 17:55 更新：PR 已关闭 + 一键复现已上线
+
+- `MertensRHLimit` 工具 PR #7174 已 **closed**（GitHub 不能删除 PR，只能关闭）；关闭评论说明了原因（无 gap → advisory/索引不可过），并指向 gist。
+- 一键复现已放进 gist（6 个文件）：https://gist.github.com/COH2357/43ab157b732a92c6752339de63a02922
+  - `README.md`、`MertensRHLimit.lean`（44,316 B，SHA-256 `725e16…`）、`verify.py`、`reproduce.ps1`、`reproduce.sh`、`SHA256SUMS`
+  - 脚本会浅克隆 pinned commit `1dfedf0c…` → `lake exe cache get` → `lake build` 5 个依赖 → 下载源文件到 `research/mertens-rh/` → 跑 `verify.py`，预期 `ALL CHECKS PASSED`。
+  - 已在本机用 PS5.1、PS7、以及现有仓库路径测试通过；fresh-clone 的 shallow fetch（pinned SHA）也验证可达。
+- Discussion #7128 已更新：一键复现命令、pinned commit、修正的字节数/文件数、PR 关闭原因与后续路径（等维护者注册工具 gap 后再开 PR → desk 核验 ACCEPTED → 进入 verified-imports）。
