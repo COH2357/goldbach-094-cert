@@ -1,0 +1,16 @@
+# Linux/Windows 临时文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.tmp
+*.swp
+__pycache__/
+*.pyc
+
+# 本地临时/导出
+_inbox/*.tmp
+*.log.tmp
+
+# 整理过程中的临时日志（不要入库）
+_*.log
+_s.txt

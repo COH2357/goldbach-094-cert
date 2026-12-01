@@ -1,0 +1,21 @@
+x, required_T_rect, N(required_T), buthe_T, N(buthe_T), ratio_T
+x=1e+10  T_req=9.379e+16  N(T_req)=5.41e+17  T_buthe=3.221e+09  N=9.77e+09  ratio=2.91e+07
+x=1e+12  T_req=1.088e+20  N(T_req)=7.50e+20  T_buthe=3.221e+09  N=9.77e+09  ratio=3.38e+10
+x=1e+14  T_req=1.238e+23  N(T_req)=9.92e+23  T_buthe=3.221e+09  N=9.77e+09  ratio=3.84e+13
+x=1e+16  T_req=1.387e+26  N(T_req)=1.27e+27  T_buthe=3.221e+09  N=9.77e+09  ratio=4.31e+16
+x=1e+18  T_req=1.536e+29  N(T_req)=1.57e+30  T_buthe=3.221e+09  N=9.77e+09  ratio=4.77e+19
+x=1e+19  T_req=5.094e+30  N(T_req)=5.50e+31  T_buthe=3.221e+09  N=9.77e+09  ratio=1.58e+21
+
+tail of rectangular kernel at x=1e19 for various T (target 0.94*sqrt(x)=2.973e+09)
+  T=1e+09  tail=5.145e+30  ratio_to_target=1.73e+21
+  T=1e+12  tail=6.526e+27  ratio_to_target=2.20e+18
+  T=1e+18  tail=9.289e+21  ratio_to_target=3.13e+12
+  T=1e+24  tail=1.205e+16  ratio_to_target=4.05e+06
+  T=1e+30  tail=1.482e+10  ratio_to_target=4.98e+00
+
+x=1e4, T=100: tail = 19250340.371976182
+x=1e4: 0.94*sqrt(x) = 94.0
+Bessel-kernel cost model: zeros needed = N(T), sample points per interval
+N(3.221e9) = 9769079473.303125
+Buthe max shard 1.25e10 items, 4 zero-sum terms each -> 5e10 multiply-adds per point
+total Buthe: 1200 CPU-hours on 2010 Xeon ~ 1.2e3*3.6e3*2.27e9 = 9.81e+15 flops-ish

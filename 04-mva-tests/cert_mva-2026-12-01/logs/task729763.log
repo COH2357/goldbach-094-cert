@@ -1,0 +1,42 @@
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1087:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1087:34: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1087:58: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1087:62: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1087:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1087:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1087:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1100:20: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1100:34: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1100:58: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1100:62: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1100:62: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1100:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+E:\dsh-work\gedebahe\lean\Conjectures\Cuts\Task7297637066adea8289a754b2.lean:1100:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`

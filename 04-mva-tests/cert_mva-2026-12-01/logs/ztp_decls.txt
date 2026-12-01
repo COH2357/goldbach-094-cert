@@ -1,0 +1,36 @@
+37:namespace ZeroReciprocalConstant
+59:theorem norm_sum_bound {ι : Type*} (w : ι → ℂ) (m : ι → ℕ) {c : ℝ}
+109:end ZeroReciprocalConstant
+114:namespace XiZetaOrder
+142:theorem zero_iff (s : ℂ) (h : 0 < s.re ∧ s.re < 1) :
+149:theorem order_eq (ha : Differentiable ℂ xi) (s : ℂ) (h : 0 < s.re ∧ s.re < 1) :
+165:def zeroEquiv : {w : ℂ // xi w = 0} ≃
+174:end XiZetaOrder
+176:namespace ZetaTrivialSeries
+178:noncomputable def point (k : ℕ) : ℂ := -(2*((k:ℂ)+1))
+179:noncomputable def correction (x : ℝ) (k : ℕ) : ℂ :=
+206:theorem bound (x : ℝ) (hx : 1 ≤ x) :
+222:end ZetaTrivialSeries
+224:namespace RealPsiAlgebra
+228:def e (x : ℝ) (w : ℂ) := ((x:ℂ)^w-(x:ℂ)⁻¹)/(w*(w+1))
+255:theorem assemble {ι : Type*} (x : ℝ) (hx : 2 ≤ x) (w : ι → ℂ) (m : ι → ℕ)
+294:end RealPsiAlgebra
+297:namespace RealPsiFinish
+301:theorem from_real_formula (xi : ℂ → ℂ) (ha : Differentiable ℂ xi)
+358:end RealPsiFinish
+363:namespace SchoenfeldRH.Explicit
+372:theorem perron_weighted_real (a : ℕ → ℂ) (c μ : ℝ) (hc : 0 < c) (hμ : 1 < c + μ)
+448:theorem explicit_formula_real (x : ℝ) (hx : 1 ≤ x) (μ : ℝ) (hμ : 0 < μ ∨ μ < -1)
+615:end SchoenfeldRH.Explicit
+617:namespace GoldbachRealPsi
+620:theorem first_premise :
+646:end GoldbachRealPsi
+648:namespace UnconditionalZeroTail
+650:noncomputable def kernel (t : ℝ) (z : ℂ) : ℝ :=
+684:theorem finite_tail {ι : Type*} (z : ι → ℂ) (m : ι → ℕ) {t c : ℝ} (ht : 3 ≤ t)
+707:end UnconditionalZeroTail
+708:namespace UnconditionalZeroTail
+712:theorem transported_tail (xi : ℂ → ℂ) (hd : Differentiable ℂ xi)
+758:end UnconditionalZeroTail
+760:theorem psi_from_positive_kernel
+866:theorem Conjectures.Goldbach.ZetaTruncatedExplicitPsi :

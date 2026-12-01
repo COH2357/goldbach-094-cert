@@ -1,0 +1,13 @@
+# 统一换行处理 + 二进制保真
+* text=auto
+
+# 文献与数据（避免 Git 对数据文件做换行转换）
+*.pdf binary
+*.zip binary
+*.psb binary
+*.cmp binary
+*.png binary
+*.jpg binary
+
+# 待整理/临时的数据文件保持原样
+3973-data/** -text

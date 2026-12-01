@@ -1,0 +1,41 @@
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:15:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:62:4: error: linarith failed to find a contradiction
+case inl
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 30
+hTpos : 0 < T
+hsq : √(10 ^ 19) ^ 2 = 10 ^ 19
+hnn : 0 ≤ √(10 ^ 19)
+hsqrt : √(10 ^ 19) ≤ 10000000000
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 19) ^ 2
+hcase : T ≤ 10 ^ 29
+hlo : 10000000000 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+hv : 2 * (10 ^ 19) ^ 2 * 5 / 10 ^ 29 = 10000000000
+a✝ : 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T ≤ 47 / 50 * √(10 ^ 19)
+⊢ False
+failed
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:68:4: error: linarith failed to find a contradiction
+case inr
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 30
+hTpos : 0 < T
+hsq : √(10 ^ 19) ^ 2 = 10 ^ 19
+hnn : 0 ≤ √(10 ^ 19)
+hsqrt : √(10 ^ 19) ≤ 10000000000
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 19) ^ 2
+hcase : 10 ^ 29 ≤ T
+hlog : 63 ≤ Real.log T + 5
+hlo : 12600000000 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+hv : 2 * (10 ^ 19) ^ 2 * 63 / 10 ^ 30 = 12600000000
+a✝ : 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T ≤ 47 / 50 * √(10 ^ 19)
+⊢ False
+failed

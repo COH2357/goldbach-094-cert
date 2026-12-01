@@ -1,0 +1,218 @@
+===== zeta/zero/cert related module files =====
+     1107  lean\Conjectures\Goldbach\RhZetaZeroSum.lean
+      613  lean\Conjectures\Goldbach\StripGeometryZetaFloor.lean
+    44763  lean\Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean
+   609551  lean\Conjectures\Goldbach\ZetaZeroCountExplicit.lean
+     3561  lean\Conjectures\Goldbach\CosetZeroShiftShare.lean
+   344212  lean\Conjectures\Goldbach\DeepThreeQuartersExceptionalZeroCriterion.lean
+  1970832  lean\Conjectures\Goldbach\FixedModulusZeroClassSquare.lean
+   438863  lean\Conjectures\Goldbach\FrontierNoSiegelZero.lean
+   870478  lean\Conjectures\Goldbach\GmDirichletZeroCount.lean
+    27687  lean\Conjectures\Goldbach\PartnerDyadicZeroBlock.lean
+     5111  lean\Conjectures\Goldbach\PrimitiveZeroWindowIncrement.lean
+      386  lean\Conjectures\Goldbach\RamZero.lean
+     1107  lean\Conjectures\Goldbach\RhZetaZeroSum.lean
+    31545  lean\Conjectures\Goldbach\ZeroAdditiveTwistDyadic.lean
+      781  lean\Conjectures\Goldbach\ZeroBlocksBlockEnergy.lean
+      302  lean\Conjectures\Goldbach\ZeroBlocksCpowNorm.lean
+      913  lean\Conjectures\Goldbach\ZeroBlocksCutTail.lean
+      862  lean\Conjectures\Goldbach\ZeroBlocksHeightCount.lean
+     1515  lean\Conjectures\Goldbach\ZeroBlocksHighGain.lean
+      474  lean\Conjectures\Goldbach\ZeroBlocksNormalizedPhase.lean
+      686  lean\Conjectures\Goldbach\ZeroBlocksPairCancel.lean
+      438  lean\Conjectures\Goldbach\ZeroBlocksPairDefect.lean
+     1448  lean\Conjectures\Goldbach\ZeroBlocksWeightedDenom.lean
+      736  lean\Conjectures\Goldbach\ZeroBlocksWeightPerturb.lean
+      406  lean\Conjectures\Goldbach\ZeroIndexCross.lean
+      421  lean\Conjectures\Goldbach\ZeroPhaseProduct.lean
+   609551  lean\Conjectures\Goldbach\ZetaZeroCountExplicit.lean
+     9922  lean\Conjectures\QuadraticPrimes\GaussInverseZeroMode.lean
+     1366  lean\Conjectures\QuadraticPrimes\LeventDirichletZeroLine.lean
+      941  lean\Conjectures\QuadraticPrimes\LeventRhZeroLine.lean
+     4184  lean\Conjectures\QuadraticPrimes\LeventZeroWindowTail.lean
+      417  lean\Conjectures\TwinPrimes\ZeroExtension.lean
+     6956  lean\Conjectures\Goldbach\CubicShortIntervalRigidity.lean
+    11844  lean\Conjectures\Goldbach\FiniteMajorRescaledIntervalKernel.lean
+    22832  lean\Conjectures\Goldbach\GrhShortIntervalGoldbachDensity.lean
+   264039  lean\Conjectures\Goldbach\RhShortIntervalLarge.lean
+     4069  lean\Conjectures\Goldbach\RhShortIntervalMany.lean
+     3728  lean\Conjectures\LogRank\IntervalAnchor.lean
+     1800  lean\Conjectures\QuadraticPrimes\IntervalResidueCount.lean
+      316  lean\Conjectures\SquarePacking\IntervalHull.lean
+     6067  lean\Conjectures\Goldbach\ExplicitPsiSubTheta.lean
+   488475  lean\Conjectures\Goldbach\GmUnsmoothPsiAp.lean
+   758456  lean\Conjectures\Goldbach\RhSchoenfeldPsi.lean
+   226664  lean\Conjectures\Goldbach\SharpSingularSeriesRatios.lean
+    44763  lean\Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean
+    77104  lean\Conjectures\QuadraticPrimes\HighEventualEpsilon.lean
+   208299  lean\Conjectures\QuadraticPrimes\LeventModFourPsi.lean
+     4761  lean\Conjectures\Goldbach\AbelThetaToPiLi.lean
+     6067  lean\Conjectures\Goldbach\ExplicitPsiSubTheta.lean
+   752403  lean\Conjectures\Goldbach\FixedApThetaHalfBudget.lean
+     2011  lean\Conjectures\Goldbach\FixedApThetaReduction.lean
+     1776  lean\Conjectures\Goldbach\RhThetaBound.lean
+  1224999  lean\Conjectures\Goldbach\ShortProgressionsMeanTheta.lean
+     1751  lean\Conjectures\Goldbach\ThetaCosetFactor.lean
+     1925  lean\Conjectures\Goldbach\ThetaFiberProjection.lean
+     2230  lean\Conjectures\Goldbach\ThetaOrthogonalResidual.lean
+     1986  lean\Conjectures\Goldbach\ThetaPartitionRefinement.lean
+     1781  lean\Conjectures\Goldbach\ThetaReflectedFiber.lean
+    18158  lean\Conjectures\Goldbach\ThetaResidueOverlapMinimum.lean
+    97938  lean\Conjectures\JoshiAbc\DeepThetaWitnessIndex.lean
+    25347  lean\Conjectures\JoshiAbc\LocalThetaGeneration.lean
+      282  lean\Conjectures\JoshiAbc\ThetaExponent.lean
+      935  lean\Conjectures\JoshiAbc\ThetaMinimum.lean
+    13530  lean\Conjectures\JoshiAbc\ThetaRatioNorm.lean
+     4152  lean\Conjectures\QuadraticPrimes\LeventThetaArithmeticMatch.lean
+    74562  lean\Conjectures\QuadraticPrimes\LeventThetaMargin.lean
+      793  lean\Conjectures\TwinPrimes\ThetaErrorBudget.lean
+    10898  lean\Conjectures\Goldbach\MertensAbelBridge.lean
+   201312  lean\Conjectures\Goldbach\MertensSmallRangeCert.lean
+   251688  lean\Conjectures\QuadraticPrimes\SieveMertensDensity.lean
+     7684  lean\Conjectures\Goldbach\DiagonalRiemannConstant.lean
+      799  lean\Conjectures\Goldbach\BeaumontNearHitWindow.lean
+      656  lean\Conjectures\Goldbach\ConductorHighEdge.lean
+     3192  lean\Conjectures\Goldbach\FrontierGrhDeepEquivalence.lean
+   515880  lean\Conjectures\Goldbach\FrontierGrhMediumZones.lean
+   342592  lean\Conjectures\Goldbach\GrhGoldbachExceptionDensity.lean
+   206990  lean\Conjectures\Goldbach\GrhProgressionError.lean
+    22832  lean\Conjectures\Goldbach\GrhShortIntervalGoldbachDensity.lean
+   213126  lean\Conjectures\Goldbach\GrhSmallModSaving.lean
+     3633  lean\Conjectures\Goldbach\GrhWindowsCenteredPrime.lean
+   209812  lean\Conjectures\Goldbach\GrhWindowsClassEnergy.lean
+   207115  lean\Conjectures\Goldbach\GrhWindowsClassGap.lean
+   210573  lean\Conjectures\Goldbach\GrhWindowsCoarseModuli.lean
+     2369  lean\Conjectures\Goldbach\GrhWindowsDyadic.lean
+   215303  lean\Conjectures\Goldbach\GrhWindowsDyadicGain.lean
+   226008  lean\Conjectures\Goldbach\GrhWindowsMajorPhase.lean
+   209946  lean\Conjectures\Goldbach\GrhWindowsShort.lean
+     2657  lean\Conjectures\Goldbach\GrhWindowsThirds.lean
+   209853  lean\Conjectures\Goldbach\GrhWindowsUniformTest.lean
+   208272  lean\Conjectures\Goldbach\GrhWindowsWindow.lean
+     3144  lean\Conjectures\Goldbach\LinnikTwelveAllEvenGrh.lean
+     2749  lean\Conjectures\Goldbach\LinnikTwelveHighRangeGrh.lean
+  2114563  lean\Conjectures\Goldbach\LinnikTwelveWeightedLowerGrh.lean
+   115884  lean\Conjectures\Goldbach\PartnerHeightRenormalizedSquare.lean
+      278  lean\Conjectures\Goldbach\PowerHeightBound.lean
+    21102  lean\Conjectures\Goldbach\RhLinnikEighteenAllRange.lean
+   181013  lean\Conjectures\Goldbach\RhSchoenfeldPiAssembly.lean
+   758456  lean\Conjectures\Goldbach\RhSchoenfeldPsi.lean
+   264039  lean\Conjectures\Goldbach\RhShortIntervalLarge.lean
+     4069  lean\Conjectures\Goldbach\RhShortIntervalMany.lean
+     1776  lean\Conjectures\Goldbach\RhThetaBound.lean
+     1107  lean\Conjectures\Goldbach\RhZetaZeroSum.lean
+      559  lean\Conjectures\JoshiAbc\LinearHull.lean
+     3741  lean\Conjectures\QuadraticPrimes\AngularHeckeFejerDeterminantKernel.lean
+   175833  lean\Conjectures\QuadraticPrimes\LeventFixedAGrhProgression.lean
+   212818  lean\Conjectures\QuadraticPrimes\LeventGrhRootProgressions.lean
+      941  lean\Conjectures\QuadraticPrimes\LeventRhZeroLine.lean
+      705  lean\Conjectures\TwinPrimes\RhContour.lean
+   225050  lean\Conjectures\TwinPrimes\RhSquareDiagonal.lean
+     4830  lean\Conjectures\TwinPrimes\WindowEndpointOverhang.lean
+
+===== verified-imports candidates (count 44) =====
+Conjectures.Cuts.Cut6a94d1b1aa1bed1583242679
+Conjectures.Cuts.Cutba94dcfdc0b6967654acce9f
+Conjectures.Cuts.Task0591a6f08ab0a403450af054
+Conjectures.Cuts.Task1a7e94ca94d6edbbbfe77fd8
+Conjectures.Cuts.Task53315ea94d81272b7a2b7e5e
+Conjectures.Cuts.Task8e78ac21647ba04105f97cb2
+Conjectures.Cuts.Taska94d632967570e9e5d4aeac8
+Conjectures.Cuts.Taskbeaa3a0a527076665a66aeb0
+Conjectures.Cuts.Taskeaf99cda31efb641d9a1abb4
+Conjectures.Goldbach.AbelThetaToPiLi
+Conjectures.Goldbach.DiagonalRiemannConstant
+Conjectures.Goldbach.ExplicitPsiSubTheta
+Conjectures.Goldbach.FixedApThetaHalfBudget
+Conjectures.Goldbach.FixedApThetaReduction
+Conjectures.Goldbach.GmUnsmoothPsiAp
+Conjectures.Goldbach.MertensAbelBridge
+Conjectures.Goldbach.MertensSmallRangeCert
+Conjectures.Goldbach.RhSchoenfeldPiAssembly
+Conjectures.Goldbach.RhSchoenfeldPsi
+Conjectures.Goldbach.RhShortIntervalLarge
+Conjectures.Goldbach.RhZetaZeroSum
+Conjectures.Goldbach.ShortProgressionsMeanTheta
+Conjectures.Goldbach.StripGeometryZetaFloor
+Conjectures.Goldbach.ThetaCosetFactor
+Conjectures.Goldbach.ThetaFiberProjection
+Conjectures.Goldbach.ThetaOrthogonalResidual
+Conjectures.Goldbach.ThetaPartitionRefinement
+Conjectures.Goldbach.ThetaReflectedFiber
+Conjectures.Goldbach.ThetaResidueOverlapMinimum
+Conjectures.Goldbach.ZetaTruncatedExplicitPsi
+Conjectures.Goldbach.ZetaZeroCountExplicit
+Conjectures.JoshiAbc.DeepThetaWitnessIndex
+Conjectures.JoshiAbc.LocalThetaGeneration
+Conjectures.JoshiAbc.ThetaExponent
+Conjectures.JoshiAbc.ThetaMinimum
+Conjectures.JoshiAbc.ThetaRatioNorm
+Conjectures.QuadraticPrimes.LeventModFourPsi
+Conjectures.QuadraticPrimes.LeventRhZeroLine
+Conjectures.QuadraticPrimes.LeventThetaArithmeticMatch
+Conjectures.QuadraticPrimes.LeventThetaMargin
+Conjectures.QuadraticPrimes.SieveMertensDensity
+Conjectures.TwinPrimes.RhContour
+Conjectures.TwinPrimes.RhSquareDiagonal
+Conjectures.TwinPrimes.ThetaErrorBudget
+
+===== open tasks by wall family (pool snapshot gt_r23, n=940) =====
+--- psi_0.94: 25 tasks, points=21988
+    L-goldbach-cut-525253c7f9544942e8f95d65 | 1025 | On [10^11, 5*10^11] the psi error stays at most 0.94 sqrt(x). ψ 误差在 [10^11, 5·10^11] 上不超过 0.94√x。
+    L-goldbach-cut-29a8d5f040854d5918f0232a | 924 | On (10^17, 10^19] the same one-sided bound holds. ψ 单侧误差在 (10^17, 10^19] 上不超过 0.94√x。
+    L-goldbach-cut-deb9d32d046dbefdd6e85339 | 924 | On (10^15, 10^17] the one-sided psi error stays at most 0.94 sqrt(x). ψ 单侧误差在 (10^15, 10^17] 上不超过 0.94√x。
+    L-goldbach-cut-8ee887b3d92e71b72a9fbd09 | 918 | Prove the one-sided lower bound x - Chebyshev.psi x <= 0.94 * sqrt x for 10^10 <= x <= 10^12. 在 10^10 <= x <= 10^12 上证明 Chebyshev psi 误差的单侧下
+    L-goldbach-cut-b3dbd833b3b9ff4ba6387037 | 915 | On [10^12, 10^14] the same bound holds. ψ 误差在 [10^12, 10^14] 上不超过 0.94√x。
+    L-goldbach-cut-656a6caa09625d69e11d0884 | 914 | On [10^14, 10^17] the psi error stays at most 0.94 sqrt(x). ψ 误差在 [10^14, 10^17] 上不超过 0.94√x。
+    L-goldbach-cut-b6d76c238037b44b1f695498 | 914 | On [10^17, 10^19] the same bound holds. ψ 误差在 [10^17, 10^19] 上不超过 0.94√x。
+    L-goldbach-cut-cd315a96cb913a3f0fd857f8 | 909 | On [10^10, 10^12], if x1 is nonnegative then x1 - psi(x1) <= 0.94 sqrt(x1). 在 [10^10, 10^12] 上，若 x1 非负，则 x1 − ψ(x1) ≤ 0.94√x1。
+    L-goldbach-cut-142d229b0119cc0dfcb68b4a | 895 | On [10^10, 10^14] the psi error is at most 0.94 sqrt(x) and x >= 0. [10^10, 10^14] 上 ψ 误差不超过 0.94√x 且 x ≥ 0。
+    L-goldbach-cut-5c4a1528349d772047b750ac | 894 | One-sided Chebyshev bound psi x - x <= 0.94 sqrt x on the lower range 10^14 to 10^16. 下段区间 10^14 至 10^16 上的单侧 Chebyshev 误差界 psi x - x <= 0.9
+    L-goldbach-cut-7870ffe2372d10775afdb134 | 894 | One-sided Chebyshev bound psi x - x <= 0.94 sqrt x on the upper range 10^16 to 10^19. 上段区间 10^16 至 10^19 上的单侧 Chebyshev 误差界 psi x - x <= 0.9
+    L-goldbach-cut-21f722346401bff929a3538b | 889 | On [10^10, 10^13] the psi error stays at most 0.94 sqrt(x). ψ 误差在 [10^10, 10^13] 上不超过 0.94√x。
+--- theta_buethe: 3 tasks, points=2355
+    L-goldbach-cut-9d71819fe7ab5e3668be5390 | 798 | Buthe (2018, Math. Comp. 87, 1991-2009), Theorem 2, (1.6) and (1.7), taken from x = 1427 (the printed limit 1423 of (1.6) fails just below t
+    L-goldbach-cut-4852f9188fd05dfe6564b445 | 796 | Buethe finite-range Chebyshev theta bound (Math. Comp. 87, 2018, Theorem 2): on 10^12 <= t <= 10^19, 0 <= t - theta(t) <= 2 sqrt(t). Büthe 有
+    L-goldbach-cut-bb7e8f56607436e8d343744b | 761 | On 10^12 <= t <= 10^19, t - theta(t) <= 2*sqrt(t), the explicit upper-bound side. 在 10^12 ≤ t ≤ 10^19 上 t − θ(t) ≤ 2√t，即 Büthe 显式上界估计一侧。
+--- mertens_mid: 19 tasks, points=16681
+    L-goldbach-cut-d5e96a1b5ac604ae8a6b79c4 | 997 | Two-sided piecewise-error Mertens reciprocal-prime estimate on the remaining range exp 10 < x. 大范围 exp 10 < x 上的分段误差 Mertens 倒数素数和双侧估计。
+    L-goldbach-cut-9f013fa21da88fdc30aa3261 | 953 | Discrete integer-grid reciprocal-prime lower bound on (10^8, 10^12]: the log-log main term plus the Meissel-Mertens constant (Euler-Maschero
+    L-goldbach-cut-1b4556b51c2036da40676042 | 945 | Discrete integer-grid reciprocal-prime lower bound on (exp 10, 10^12]: the log-log main term plus the Meissel-Mertens constant (Euler-Masche
+    L-goldbach-cut-bdf3c09c7b4bccdde1298b7c | 937 | Discrete integer-grid reciprocal-prime lower bound on (10^12, 10^15]: the log-log main term plus the Meissel-Mertens constant (Euler-Mascher
+    L-goldbach-cut-99aa157bbe91de4957f74657 | 932 | On the low part of the square grid, x1 < 10^7, the Mertens-type upper bound holds. 平方网格低段 x1 < 10^7 上，Mertens 型上界成立。
+    L-goldbach-cut-3e06bb4c1f6e7be56e47fdb3 | 891 | Both Mertens bounds on the upper range 10^6 < x <= 10^12. 高区 10^6 < x ≤ 10^12 上的双侧 Mertens 估计。
+    L-goldbach-cut-eb40f0c1f4375adee70e78a6 | 888 | Discrete integer-grid reciprocal-prime upper bound between 10 to the 12 and 10 to the 15: the log-log main term at the left endpoint x3 minu
+    L-goldbach-cut-0e967a3155da9256f344529e | 875 | On 10^12 < x <= 10^13 the explicit Mertens upper bound holds. 在 10^12 < x ≤ 10^13 上，Mertens 倒数素数和的显式上界成立。
+    L-goldbach-cut-784adf3ee775545957178eba | 874 | On 10^12 < x <= 10^13 the explicit Mertens lower bound holds. 在 10^12 < x ≤ 10^13 上，Mertens 倒数素数和的显式下界成立。
+    L-goldbach-cut-c8aeaad38bcfa8fd2f2a1749 | 856 | Prove the same discrete reciprocal-prime lower bound on the integer grid (10^10, 10^12]. 在整数网格 (10^10, 10^12] 上证明同一条素数倒数和离散下界。
+    L-goldbach-cut-25585ce02bc9c835920df467 | 848 | Prove the Mertens reciprocal-prime upper bound on the lower sub-range 10^12 < x <= 10^15. 在 10^12 < x <= 10^15 上证明 Mertens 倒数素数和上界。
+    L-goldbach-cut-411462fb40b13f9347b72236 | 848 | Lower-bound half: only the inequality that log log x plus the constant minus 2964e-9 over log x is at most the reciprocal prime sum. 下界一半：只证
+--- tables_bklnw: 1 tasks, points=798
+    L-goldbach-cut-ddcd994327b2928ec65b3f50 | 798 | Broadbent-Kadiri-Lumley-Ng-Wilk (2021, Math. Comp. 90, 2281-2315), Appendix B.1, Table 8, rows b = 40, 45, 50, 100: on [e^40, e^45], [e^45, 
+--- bmor_ap: 32 tasks, points=27424
+    L-goldbach-cut-18e2796d5b1f02703e2a8091 | 1098 | At level three-fifths, bound the weighted sum over moduli of the largest phased sum of primitive nonprincipal twists over reduced classes. 在
+    L-goldbach-cut-ea7100b166f4a977582acbb0 | 1018 | At the specified grid points bound the discrepancy in each reduced progression from y divided by the totient by twice the square root of y. 
+    L-goldbach-cut-79a7f66417016c67f2ca8c79 | 1004 | At level three fifths prove the worst reduced-residue estimate on nonsquarefree moduli all of whose square divisors have roots bounded by th
+    L-goldbach-cut-b3dfc685c73634dc8bff2c51 | 943 | At some prime modulus on the square-root scale, bound only the large-gap solutions with differing residue multisets or a singular class. 在平方
+    L-goldbach-cut-fd1bfeefe576e2700cc35623 | 934 | On the small-moduli range 3 <= q <= 30 the grid psi deviation stays at most 2 sqrt(y). 小模数段 3 ≤ q ≤ 30 上，网格剩余类的 ψ 偏离不超过 2√y（可逐个模数枚举）。
+    L-goldbach-cut-1a48fa1ee6c0b5b7e670fcb6 | 913 | For every odd modulus 3 ≤ m ≤ 52 and every reduced class, the progression psi error on [10^10, 10^12] is at most 4 sqrt(x). 对奇模 3 ≤ m ≤ 52 的
+    L-goldbach-cut-c28af1d91279e1358a0e7865 | 911 | For every odd modulus 3 ≤ m ≤ 52 and every reduced class, the progression psi error on [8·10^9, 10^10] is at most 4 sqrt(x). 对奇模 3 ≤ m ≤ 52 
+    L-goldbach-cut-097420353020d867d3bc0bf2 | 907 | The large-modulus range: for 31 ≤ q ≤ 105 and coprime residues, the absolute psi error on the progression stays within x/(10080·log x). 较大模数
+    L-goldbach-cut-542bae00725d439490d5f9a7 | 907 | The small-modulus range: for 3 ≤ q ≤ 30 and coprime residues, the absolute psi error on the progression stays within x/(10080·log x). 小模数段：对
+    L-goldbach-cut-bc41b01f0a1726b365525de4 | 883 | On the frozen long lags the signed high-prime correlation, centered by the exact mod-210 unit-pair density, eventually contributes at most n
+    L-goldbach-cut-012dfcf29b7afe451946fd37 | 869 | L-function input: for 31 <= q <= 105, a coprime residue a and x >= 10^12, the psi sum on the class differs from x/phi(q) by at most x/(11200
+    L-goldbach-cut-b6957f6301c6d1967fb7545f | 867 | Even-modulus layer: the two-sided BMOR psi error bound for even q with 3 <= q <= 30 (q carries a power of two, handled separately). 偶模数层：3 ≤
+--- explicit_psi_theta: 18 tasks, points=15386
+    L-goldbach-cut-43d93d2c0de424af7084c975 | 1025 | At one positive relative width bound the separated rough semiprime and prime representations, reserving the explicit near-diagonal allowance
+    L-goldbach-cut-136f27a2a8ad859ccda1f5de | 942 | The explicit bound holds on the odd prime-modulus layer. 奇素模数层（q 为素数）上，该显式上界成立。
+    L-goldbach-cut-4337f091086810f4d8f40295 | 942 | The explicit bound holds on the odd composite-modulus layer (reducible to prime powers by CRT). 奇合数模数层上，该显式上界成立（可经 CRT 归约到素数幂）。
+    L-goldbach-cut-c167e689eb22320c937bfae5 | 924 | Bound the explicit prime-pair difference sum for truncated two-power shifts with a fixed second-moment margin above half-density. 对奇素数和截断的两个
+    L-goldbach-cut-063998f671e03177968767f3 | 899 | Small moduli (11 <= q <= 20): the same explicit error bound. 小模数段（11 ≤ q ≤ 20）：同一显式误差界。
+    L-goldbach-cut-c354deaafbc0fa38d65bf988 | 899 | Large moduli (21 <= q <= 30): the same explicit error bound. 大模数段（21 ≤ q ≤ 30）：同一显式误差界。
+    L-goldbach-cut-1bce9c1295e389dab44527d3 | 890 | Find a shift with half at least six and at most six set bits in that half, below the subpower budget, whose prime-power pair count exceeds t
+    L-goldbach-cut-dbcf94a3f3ccd86b13e94940 | 874 | The same explicit lower bound holds on 10^13 < x <= 10^15. 在 10^13 < x ≤ 10^15 上，同一显式下界成立。
+    L-goldbach-cut-3682c2ccd12c2f4d70ac58f2 | 856 | Explicit von Mangoldt estimate on the q = 2 mod 4 layer for 10^10 <= x3 <= 10^11. 层 q = 2 mod 4 上 10^10 <= x3 <= 10^11 的显式 von Mangoldt 估计。
+    L-goldbach-cut-7aebf8488cf942446345e284 | 856 | Explicit von Mangoldt estimate on the q = 2 mod 4 layer for 10^11 <= x3 <= 10^12. 层 q = 2 mod 4 上 10^11 <= x3 <= 10^12 的显式 von Mangoldt 估计。
+    L-goldbach-cut-8b8d13cc21972c8e848bf860 | 814 | Up to ten to the eighteenth the explicit psi upper bound holds. 参数不超过十的十八次方时，psi 的显式上界成立。
+    L-goldbach-cut-35367600d00bd4ca195f37ae | 812 | Up to ten to the twelfth the explicit psi error bound and nonnegativity both hold. 参数不超过十的十二次方时，psi 的显式误差界与非负性同时成立。
+total matched 98 tasks, points=84632

@@ -1,0 +1,3 @@
+<lean-cache>\packages\mathlib\Mathlib\Analysis\SpecialFunctions\Log\Basic.lean:160:theorem log_le_iff_le_exp (hx : 0 < x) : log x ≤ y ↔ x ≤ exp y := by rw [← exp_le_exp, exp_log hx]
+<lean-cache>\packages\mathlib\Mathlib\Analysis\SpecialFunctions\Log\Basic.lean:164:theorem le_log_iff_exp_le (hy : 0 < y) : x ≤ log y ↔ exp x ≤ y := by rw [← exp_le_exp, exp_log hy]
+<lean-cache>\packages\mathlib\Mathlib\Analysis\SpecialFunctions\Log\Basic.lean:287:theorem log_pow (x : ℝ) (n : ℕ) : log (x ^ n) = n * log x := by

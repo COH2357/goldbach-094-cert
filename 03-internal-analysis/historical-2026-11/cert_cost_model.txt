@@ -1,0 +1,241 @@
+file bytes: 1311577, lines: 9177
+
+step endpoints:
+       4210704 ->     29376528  delta=    25165824  delta/sqrt(mid)=   6141.0
+       4210704 ->    306200592  delta=   301989888  delta/sqrt(mid)=  24240.3
+       4210704 ->    998260752  delta=   994050048  delta/sqrt(mid)=  44400.4
+      29376528 ->     54542352  delta=    25165824  delta/sqrt(mid)=   3885.0
+      54542352 ->     79708176  delta=    25165824  delta/sqrt(mid)=   3071.6
+      79708176 ->    104874000  delta=    25165824  delta/sqrt(mid)=   2619.6
+     104874000 ->    155205648  delta=    50331648  delta/sqrt(mid)=   4413.7
+     155205648 ->    205537296  delta=    50331648  delta/sqrt(mid)=   3747.6
+     205537296 ->    255868944  delta=    50331648  delta/sqrt(mid)=   3313.7
+     255868944 ->    306200592  delta=    50331648  delta/sqrt(mid)=   3002.3
+     306200592 ->    356532240  delta=    50331648  delta/sqrt(mid)=   2764.9
+     306200592 ->    998260752  delta=   692060160  delta/sqrt(mid)=  27098.4
+     356532240 ->    406863888  delta=    50331648  delta/sqrt(mid)=   2576.2
+     406863888 ->    457195536  delta=    50331648  delta/sqrt(mid)=   2421.5
+     457195536 ->    507527184  delta=    50331648  delta/sqrt(mid)=   2291.7
+     507527184 ->    557858832  delta=    50331648  delta/sqrt(mid)=   2180.7
+     557858832 ->    608190480  delta=    50331648  delta/sqrt(mid)=   2084.5
+     608190480 ->    658522128  delta=    50331648  delta/sqrt(mid)=   1999.9
+     658522128 ->    708853776  delta=    50331648  delta/sqrt(mid)=   1924.9
+     708853776 ->    759185424  delta=    50331648  delta/sqrt(mid)=   1857.8
+     759185424 ->    809517072  delta=    50331648  delta/sqrt(mid)=   1797.2
+     809517072 ->    859848720  delta=    50331648  delta/sqrt(mid)=   1742.1
+     859848720 ->    910180368  delta=    50331648  delta/sqrt(mid)=   1691.9
+     910180368 ->    960512016  delta=    50331648  delta/sqrt(mid)=   1645.7
+     960512016 ->    998260752  delta=    37748736  delta/sqrt(mid)=   1206.2
+     998260752 ->   1048592400  delta=    50331648  delta/sqrt(mid)=   1573.3
+     998260752 ->   1702903824  delta=   704643072  delta/sqrt(mid)=  19173.8
+     998260752 ->  10001334288  delta=  9003073536  delta/sqrt(mid)= 121399.7
+    1048592400 ->   1098924048  delta=    50331648  delta/sqrt(mid)=   1536.0
+    1098924048 ->   1149255696  delta=    50331648  delta/sqrt(mid)=   1501.2
+    1149255696 ->   1199587344  delta=    50331648  delta/sqrt(mid)=   1468.7
+    1199587344 ->   1249918992  delta=    50331648  delta/sqrt(mid)=   1438.2
+    1249918992 ->   1300250640  delta=    50331648  delta/sqrt(mid)=   1409.5
+    1300250640 ->   1350582288  delta=    50331648  delta/sqrt(mid)=   1382.5
+    1350582288 ->   1400913936  delta=    50331648  delta/sqrt(mid)=   1357.0
+    1400913936 ->   1451245584  delta=    50331648  delta/sqrt(mid)=   1332.8
+    1451245584 ->   1501577232  delta=    50331648  delta/sqrt(mid)=   1309.9
+    1501577232 ->   1551908880  delta=    50331648  delta/sqrt(mid)=   1288.1
+    1551908880 ->   1602240528  delta=    50331648  delta/sqrt(mid)=   1267.4
+    1602240528 ->   1652572176  delta=    50331648  delta/sqrt(mid)=   1247.7
+    1652572176 ->   1702903824  delta=    50331648  delta/sqrt(mid)=   1228.8
+    1702903824 ->   1753235472  delta=    50331648  delta/sqrt(mid)=   1210.8
+    1702903824 ->   2854240272  delta=  1151336448  delta/sqrt(mid)=  24119.6
+    1753235472 ->   1803567120  delta=    50331648  delta/sqrt(mid)=   1193.5
+    1803567120 ->   1853898768  delta=    50331648  delta/sqrt(mid)=   1177.0
+    1853898768 ->   1904230416  delta=    50331648  delta/sqrt(mid)=   1161.1
+    1904230416 ->   1954562064  delta=    50331648  delta/sqrt(mid)=   1145.9
+    1954562064 ->   1998602256  delta=    44040192  delta/sqrt(mid)=    990.6
+    1998602256 ->   2048933904  delta=    50331648  delta/sqrt(mid)=   1118.8
+    2048933904 ->   2099265552  delta=    50331648  delta/sqrt(mid)=   1105.2
+    2099265552 ->   2149597200  delta=    50331648  delta/sqrt(mid)=   1092.0
+    2149597200 ->   2199928848  delta=    50331648  delta/sqrt(mid)=   1079.3
+    2199928848 ->   2250260496  delta=    50331648  delta/sqrt(mid)=   1067.0
+    2250260496 ->   2300592144  delta=    50331648  delta/sqrt(mid)=   1055.1
+    2300592144 ->   2350923792  delta=    50331648  delta/sqrt(mid)=   1043.7
+    2350923792 ->   2401255440  delta=    50331648  delta/sqrt(mid)=   1032.5
+    2401255440 ->   2451587088  delta=    50331648  delta/sqrt(mid)=   1021.8
+    2451587088 ->   2501918736  delta=    50331648  delta/sqrt(mid)=   1011.3
+    2501918736 ->   2552250384  delta=    50331648  delta/sqrt(mid)=   1001.2
+    2552250384 ->   2602582032  delta=    50331648  delta/sqrt(mid)=    991.4
+    2602582032 ->   2652913680  delta=    50331648  delta/sqrt(mid)=    981.9
+    2652913680 ->   2703245328  delta=    50331648  delta/sqrt(mid)=    972.6
+    2703245328 ->   2753576976  delta=    50331648  delta/sqrt(mid)=    963.6
+    2753576976 ->   2803908624  delta=    50331648  delta/sqrt(mid)=    954.8
+    2803908624 ->   2854240272  delta=    50331648  delta/sqrt(mid)=    946.3
+    2854240272 ->   2904571920  delta=    50331648  delta/sqrt(mid)=    938.0
+    2854240272 ->   4351606800  delta=  1497366528  delta/sqrt(mid)=  24946.0
+    2904571920 ->   2954903568  delta=    50331648  delta/sqrt(mid)=    929.9
+    2954903568 ->   3005235216  delta=    50331648  delta/sqrt(mid)=    922.0
+    3005235216 ->   3055566864  delta=    50331648  delta/sqrt(mid)=    914.3
+    3055566864 ->   3105898512  delta=    50331648  delta/sqrt(mid)=    906.8
+    3105898512 ->   3156230160  delta=    50331648  delta/sqrt(mid)=    899.5
+    3156230160 ->   3206561808  delta=    50331648  delta/sqrt(mid)=    892.3
+    3206561808 ->   3256893456  delta=    50331648  delta/sqrt(mid)=    885.4
+    3256893456 ->   3307225104  delta=    50331648  delta/sqrt(mid)=    878.6
+    3307225104 ->   3357556752  delta=    50331648  delta/sqrt(mid)=    871.9
+    3357556752 ->   3407888400  delta=    50331648  delta/sqrt(mid)=    865.4
+    3407888400 ->   3458220048  delta=    50331648  delta/sqrt(mid)=    859.0
+    3458220048 ->   3508551696  delta=    50331648  delta/sqrt(mid)=    852.8
+    3508551696 ->   3558883344  delta=    50331648  delta/sqrt(mid)=    846.7
+    3558883344 ->   3609214992  delta=    50331648  delta/sqrt(mid)=    840.7
+    3609214992 ->   3659546640  delta=    50331648  delta/sqrt(mid)=    834.9
+    3659546640 ->   3709878288  delta=    50331648  delta/sqrt(mid)=    829.2
+    3709878288 ->   3760209936  delta=    50331648  delta/sqrt(mid)=    823.6
+    3760209936 ->   3810541584  delta=    50331648  delta/sqrt(mid)=    818.1
+    3810541584 ->   3860873232  delta=    50331648  delta/sqrt(mid)=    812.7
+    3860873232 ->   3911204880  delta=    50331648  delta/sqrt(mid)=    807.4
+    3911204880 ->   3961536528  delta=    50331648  delta/sqrt(mid)=    802.2
+    3961536528 ->   3999285264  delta=    37748736  delta/sqrt(mid)=    598.3
+    3999285264 ->   4049616912  delta=    50331648  delta/sqrt(mid)=    793.4
+    4049616912 ->   4099948560  delta=    50331648  delta/sqrt(mid)=    788.5
+    4099948560 ->   4150280208  delta=    50331648  delta/sqrt(mid)=    783.7
+    4150280208 ->   4200611856  delta=    50331648  delta/sqrt(mid)=    778.9
+    4200611856 ->   4250943504  delta=    50331648  delta/sqrt(mid)=    774.3
+    4250943504 ->   4301275152  delta=    50331648  delta/sqrt(mid)=    769.7
+    4301275152 ->   4351606800  delta=    50331648  delta/sqrt(mid)=    765.2
+    4351606800 ->   4401938448  delta=    50331648  delta/sqrt(mid)=    760.8
+    4351606800 ->   6314541072  delta=  1962934272  delta/sqrt(mid)=  26879.2
+    4401938448 ->   4452270096  delta=    50331648  delta/sqrt(mid)=    756.5
+    4452270096 ->   4502601744  delta=    50331648  delta/sqrt(mid)=    752.2
+    4502601744 ->   4552933392  delta=    50331648  delta/sqrt(mid)=    748.0
+    4552933392 ->   4603265040  delta=    50331648  delta/sqrt(mid)=    743.9
+    4603265040 ->   4653596688  delta=    50331648  delta/sqrt(mid)=    739.8
+    4653596688 ->   4703928336  delta=    50331648  delta/sqrt(mid)=    735.8
+    4703928336 ->   4754259984  delta=    50331648  delta/sqrt(mid)=    731.9
+    4754259984 ->   4804591632  delta=    50331648  delta/sqrt(mid)=    728.0
+    4804591632 ->   4854923280  delta=    50331648  delta/sqrt(mid)=    724.2
+    4854923280 ->   4905254928  delta=    50331648  delta/sqrt(mid)=    720.5
+    4905254928 ->   4955586576  delta=    50331648  delta/sqrt(mid)=    716.8
+    4955586576 ->   5005918224  delta=    50331648  delta/sqrt(mid)=    713.2
+    5005918224 ->   5056249872  delta=    50331648  delta/sqrt(mid)=    709.6
+    5056249872 ->   5106581520  delta=    50331648  delta/sqrt(mid)=    706.1
+    5106581520 ->   5156913168  delta=    50331648  delta/sqrt(mid)=    702.6
+    5156913168 ->   5207244816  delta=    50331648  delta/sqrt(mid)=    699.2
+    5207244816 ->   5257576464  delta=    50331648  delta/sqrt(mid)=    695.8
+    5257576464 ->   5307908112  delta=    50331648  delta/sqrt(mid)=    692.5
+    5307908112 ->   5358239760  delta=    50331648  delta/sqrt(mid)=    689.2
+    5358239760 ->   5408571408  delta=    50331648  delta/sqrt(mid)=    686.0
+    5408571408 ->   5458903056  delta=    50331648  delta/sqrt(mid)=    682.8
+    5458903056 ->   5509234704  delta=    50331648  delta/sqrt(mid)=    679.7
+    5509234704 ->   5559566352  delta=    50331648  delta/sqrt(mid)=    676.6
+    5559566352 ->   5609898000  delta=    50331648  delta/sqrt(mid)=    673.5
+    5609898000 ->   5660229648  delta=    50331648  delta/sqrt(mid)=    670.5
+    5660229648 ->   5710561296  delta=    50331648  delta/sqrt(mid)=    667.5
+    5710561296 ->   5760892944  delta=    50331648  delta/sqrt(mid)=    664.6
+    5760892944 ->   5811224592  delta=    50331648  delta/sqrt(mid)=    661.7
+    5811224592 ->   5861556240  delta=    50331648  delta/sqrt(mid)=    658.8
+    5861556240 ->   5911887888  delta=    50331648  delta/sqrt(mid)=    656.0
+    5911887888 ->   5962219536  delta=    50331648  delta/sqrt(mid)=    653.2
+    5962219536 ->   6012551184  delta=    50331648  delta/sqrt(mid)=    650.5
+    6012551184 ->   6062882832  delta=    50331648  delta/sqrt(mid)=    647.7
+    6062882832 ->   6113214480  delta=    50331648  delta/sqrt(mid)=    645.1
+    6113214480 ->   6163546128  delta=    50331648  delta/sqrt(mid)=    642.4
+    6163546128 ->   6213877776  delta=    50331648  delta/sqrt(mid)=    639.8
+    6213877776 ->   6264209424  delta=    50331648  delta/sqrt(mid)=    637.2
+    6264209424 ->   6314541072  delta=    50331648  delta/sqrt(mid)=    634.7
+    6314541072 ->   6364872720  delta=    50331648  delta/sqrt(mid)=    632.1
+    6314541072 ->   8006942736  delta=  1692401664  delta/sqrt(mid)=  19999.7
+    6364872720 ->   6415204368  delta=    50331648  delta/sqrt(mid)=    629.6
+    6415204368 ->   6465536016  delta=    50331648  delta/sqrt(mid)=    627.2
+    6465536016 ->   6515867664  delta=    50331648  delta/sqrt(mid)=    624.7
+    6515867664 ->   6566199312  delta=    50331648  delta/sqrt(mid)=    622.3
+    6566199312 ->   6616530960  delta=    50331648  delta/sqrt(mid)=    619.9
+    6616530960 ->   6666862608  delta=    50331648  delta/sqrt(mid)=    617.6
+    6666862608 ->   6717194256  delta=    50331648  delta/sqrt(mid)=    615.3
+    6717194256 ->   6767525904  delta=    50331648  delta/sqrt(mid)=    613.0
+    6767525904 ->   6817857552  delta=    50331648  delta/sqrt(mid)=    610.7
+    6817857552 ->   6868189200  delta=    50331648  delta/sqrt(mid)=    608.4
+    6868189200 ->   6918520848  delta=    50331648  delta/sqrt(mid)=    606.2
+    6918520848 ->   6968852496  delta=    50331648  delta/sqrt(mid)=    604.0
+    6968852496 ->   7000309776  delta=    31457280  delta/sqrt(mid)=    376.4
+    7000309776 ->   7050641424  delta=    50331648  delta/sqrt(mid)=    600.5
+    7050641424 ->   7100973072  delta=    50331648  delta/sqrt(mid)=    598.3
+    7100973072 ->   7151304720  delta=    50331648  delta/sqrt(mid)=    596.2
+    7151304720 ->   7201636368  delta=    50331648  delta/sqrt(mid)=    594.1
+    7201636368 ->   7251968016  delta=    50331648  delta/sqrt(mid)=    592.1
+    7251968016 ->   7302299664  delta=    50331648  delta/sqrt(mid)=    590.0
+    7302299664 ->   7352631312  delta=    50331648  delta/sqrt(mid)=    588.0
+    7352631312 ->   7402962960  delta=    50331648  delta/sqrt(mid)=    586.0
+    7402962960 ->   7453294608  delta=    50331648  delta/sqrt(mid)=    584.0
+    7453294608 ->   7503626256  delta=    50331648  delta/sqrt(mid)=    582.0
+    7503626256 ->   7553957904  delta=    50331648  delta/sqrt(mid)=    580.1
+    7553957904 ->   7604289552  delta=    50331648  delta/sqrt(mid)=    578.1
+    7604289552 ->   7654621200  delta=    50331648  delta/sqrt(mid)=    576.2
+    7654621200 ->   7704952848  delta=    50331648  delta/sqrt(mid)=    574.3
+    7704952848 ->   7755284496  delta=    50331648  delta/sqrt(mid)=    572.5
+    7755284496 ->   7805616144  delta=    50331648  delta/sqrt(mid)=    570.6
+    7805616144 ->   7855947792  delta=    50331648  delta/sqrt(mid)=    568.8
+    7855947792 ->   7906279440  delta=    50331648  delta/sqrt(mid)=    567.0
+    7906279440 ->   7956611088  delta=    50331648  delta/sqrt(mid)=    565.2
+    7956611088 ->   8006942736  delta=    50331648  delta/sqrt(mid)=    563.4
+    8006942736 ->   8057274384  delta=    50331648  delta/sqrt(mid)=    561.6
+    8006942736 ->  10001334288  delta=  1994391552  delta/sqrt(mid)=  21017.9
+    8057274384 ->   8107606032  delta=    50331648  delta/sqrt(mid)=    559.8
+    8107606032 ->   8157937680  delta=    50331648  delta/sqrt(mid)=    558.1
+    8157937680 ->   8208269328  delta=    50331648  delta/sqrt(mid)=    556.4
+    8208269328 ->   8258600976  delta=    50331648  delta/sqrt(mid)=    554.7
+    8258600976 ->   8308932624  delta=    50331648  delta/sqrt(mid)=    553.0
+    8308932624 ->   8359264272  delta=    50331648  delta/sqrt(mid)=    551.3
+    8359264272 ->   8409595920  delta=    50331648  delta/sqrt(mid)=    549.7
+    8409595920 ->   8459927568  delta=    50331648  delta/sqrt(mid)=    548.0
+    8459927568 ->   8510259216  delta=    50331648  delta/sqrt(mid)=    546.4
+    8510259216 ->   8560590864  delta=    50331648  delta/sqrt(mid)=    544.8
+    8560590864 ->   8610922512  delta=    50331648  delta/sqrt(mid)=    543.2
+    8610922512 ->   8661254160  delta=    50331648  delta/sqrt(mid)=    541.6
+    8661254160 ->   8711585808  delta=    50331648  delta/sqrt(mid)=    540.0
+    8711585808 ->   8761917456  delta=    50331648  delta/sqrt(mid)=    538.5
+    8761917456 ->   8812249104  delta=    50331648  delta/sqrt(mid)=    536.9
+    8812249104 ->   8862580752  delta=    50331648  delta/sqrt(mid)=    535.4
+    8862580752 ->   8912912400  delta=    50331648  delta/sqrt(mid)=    533.9
+    8912912400 ->   8963244048  delta=    50331648  delta/sqrt(mid)=    532.4
+    8963244048 ->   9013575696  delta=    50331648  delta/sqrt(mid)=    530.9
+    9013575696 ->   9063907344  delta=    50331648  delta/sqrt(mid)=    529.4
+    9063907344 ->   9114238992  delta=    50331648  delta/sqrt(mid)=    527.9
+    9114238992 ->   9164570640  delta=    50331648  delta/sqrt(mid)=    526.5
+    9164570640 ->   9214902288  delta=    50331648  delta/sqrt(mid)=    525.0
+    9214902288 ->   9265233936  delta=    50331648  delta/sqrt(mid)=    523.6
+    9265233936 ->   9315565584  delta=    50331648  delta/sqrt(mid)=    522.2
+    9315565584 ->   9365897232  delta=    50331648  delta/sqrt(mid)=    520.8
+    9365897232 ->   9416228880  delta=    50331648  delta/sqrt(mid)=    519.4
+    9416228880 ->   9466560528  delta=    50331648  delta/sqrt(mid)=    518.0
+    9466560528 ->   9516892176  delta=    50331648  delta/sqrt(mid)=    516.6
+    9516892176 ->   9567223824  delta=    50331648  delta/sqrt(mid)=    515.3
+    9567223824 ->   9617555472  delta=    50331648  delta/sqrt(mid)=    513.9
+    9617555472 ->   9667887120  delta=    50331648  delta/sqrt(mid)=    512.6
+    9667887120 ->   9718218768  delta=    50331648  delta/sqrt(mid)=    511.2
+    9718218768 ->   9768550416  delta=    50331648  delta/sqrt(mid)=    509.9
+    9768550416 ->   9818882064  delta=    50331648  delta/sqrt(mid)=    508.6
+    9818882064 ->   9869213712  delta=    50331648  delta/sqrt(mid)=    507.3
+    9869213712 ->   9919545360  delta=    50331648  delta/sqrt(mid)=    506.0
+    9919545360 ->   9969877008  delta=    50331648  delta/sqrt(mid)=    504.7
+    9969877008 ->  10001334288  delta=    31457280  delta/sqrt(mid)=    314.8
+number of forward steps: 212
+
+step-count model N ~ (2/k)(sqrt(x1)-sqrt(x0)), k~2.2e4:
+  [1.00e+09, 1.00e+10] -> 6.2 steps
+  [1.00e+10, 5.00e+10] -> 11.2 steps
+  [5.00e+10, 1.00e+11] -> 8.4 steps
+  [1.00e+10, 1.00e+11] -> 19.7 steps
+  [1.00e+10, 1.25e+10] -> 1.1 steps
+
+data regions (bytes):
+  seedTable block 3119-3173: 5620
+  data0..data255  4242-4498: 668513
+  pages           4498-4499: 4526
+  curveBranch     6858-6869: 158864
+  whole file: 1311577
+
+pi(4187000)-pi(2388) = 295107  (factorPrimes count)
+  top=1.00e+10 cap=4.188e+06 primes=295151  scale=1.00x
+  top=2.00e+10 cap=8.375e+06 primes=562962  scale=1.91x
+  top=5.00e+10 cap=2.094e+07 primes=1325930  scale=4.49x
+  top=1.00e+11 cap=4.188e+07 primes=2540293  scale=8.61x
+
+prime-bank data now: 827377 bytes; bytes/prime = 2.80
+  top=2.00e+10 -> bank 1.58 MB (linear scaling)
+  top=5.00e+10 -> bank 3.72 MB (linear scaling)
+  top=1.00e+11 -> bank 7.12 MB (linear scaling)

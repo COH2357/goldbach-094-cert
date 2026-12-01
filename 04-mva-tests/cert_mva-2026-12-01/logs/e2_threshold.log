@@ -1,0 +1,29 @@
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:15:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:24:53: error: unsolved goals
+T : ℝ
+h1 : 10 ^ 29 ≤ T
+hT : 0 < T
+h10 : 0 < 10
+⊢ 10 ^ 29 ≤ T
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:45:9: error(lean.unknownIdentifier): Unknown identifier `le_or_lt`
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:45:41: error: Tactic `rcases` failed: `x✝ : ?m.306` is not an inductive datatype
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:77:19: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 * (10 ^ 10) ^ 2 / T ≤ 2 * (10 ^ 10) ^ 2 / ?m.419
+in the target expression
+  2 * (10 ^ 10) ^ 2 * 5 / 10 ^ 16 ≤ 2 * (10 ^ 10) ^ 2 * (Real.log T + 5) / T
+
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 16
+hTpos : 0 < T
+hsq : √(10 ^ 10) ^ 2 = 10 ^ 10
+hnn : 0 ≤ √(10 ^ 10)
+hsqrt : √(10 ^ 10) ≤ 10 ^ 5
+hlog3 : 0 ≤ Real.log T
+hnum : 0 < 2 * (10 ^ 10) ^ 2
+⊢ 2 * (10 ^ 10) ^ 2 * 5 / 10 ^ 16 ≤ 2 * (10 ^ 10) ^ 2 * (Real.log T + 5) / T

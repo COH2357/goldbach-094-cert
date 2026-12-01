@@ -1,0 +1,28 @@
+total lines: 9177
+=== 20 longest lines ===
+line  6862:  17089 : private def curveBranch4 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6863:  17089 : private def curveBranch5 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6864:  17089 : private def curveBranch6 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6865:  17089 : private def curveBranch7 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6866:  17089 : private def curveBranch8 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6861:  17083 : private def curveBranch3 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6858:  17057 : private def curveBranch0 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6859:  17057 : private def curveBranch1 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  6860:  17057 : private def curveBranch2 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  4242:   6008 : private def data0 : PageTree := (.branch (.branch (.branch .zero (.leaf ⟨816452,210,20,16,
+line  4243:   5701 : private def data1 : PageTree := (.branch (.branch (.branch (.leaf ⟨2837139,210,17,13,0x63b
+line  4244:   5161 : private def data2 : PageTree := (.branch (.branch (.branch (.leaf ⟨3562326,204,16,12,0x5a7
+line  4245:   4923 : private def data3 : PageTree := (.branch (.branch (.branch (.leaf ⟨3987498,188,16,12,0x266
+line  6867:   4777 : private def curveBranch9 : CurvePageTree := (.branch (.branch (.branch (.branch (.branch (
+line  4246:   4651 : private def data4 : PageTree := (.branch (.branch (.branch (.leaf ⟨4289063,192,15,12,0x365
+line  4498:   4511 : def pages : PageTree := (.branch (.branch (.branch (.branch (.branch (.branch (.branch (.b
+line  4247:   4463 : private def data5 : PageTree := (.branch (.branch (.branch (.leaf ⟨4523146,178,15,11,0x25e
+line  4248:   4396 : private def data6 : PageTree := (.branch (.branch (.branch (.leaf ⟨4714347,179,15,11,0x4e4
+line  4249:   4307 : private def data7 : PageTree := (.branch (.branch (.branch (.leaf ⟨4875856,175,15,11,0x98c
+line  4251:   4019 : private def data9 : PageTree := (.branch (.branch (.branch (.leaf ⟨5139377,176,14,10,0x93a
+total bytes: 1311578
+top-20 bytes: 206616 (15.8%)
+top-50 bytes: 309871 (23.6%)
+top-200 bytes: 686370 (52.3%)
+decide+kernel count: 509
+largest gaps between decide blocks: [(1427, 6147), (1289, 1887), (1104, 7609), (768, 3784), (388, 4819), (297, 3367), (280, 5687), (278, 5207), (187, 3176), (120, 3664)]

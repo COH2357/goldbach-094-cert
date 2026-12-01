@@ -1,0 +1,75 @@
+⚠ [18250/18253] Replayed Conjectures.Goldbach.RhSchoenfeldPsi
+warning: Conjectures\Goldbach\RhSchoenfeldPsi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:270:49: Variable name `hc` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hc
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:1031:40: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:1035:40: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:1040:42: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:1053:46: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:2973:10: This simp argument is unused:
+  analyticOrderAt_eq_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:13876:32: `enorm_tsum_le_tsum_enorm` has been deprecated: Use `eNorm_tsum_le_tsum_eNorm` instead
+
+Hint: Replace the deprecated name:
+  en̵N̲orm_tsum_le_tsum_en̵N̲orm
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:13877:66: `MeasureTheory.AEStronglyMeasurable.enorm` has been deprecated: Use `MeasureTheory.AEStronglyMeasurable.eNorm` instead
+warning: Conjectures/Goldbach/RhSchoenfeldPsi.lean:14089:8: `Finset.Ioo_insert_right` has been deprecated: Use `Finset.insert_right_Ioo` instead
+
+Hint: Replace the deprecated name:
+  F̵i̵n̵s̵e̵t̵.̵I̵o̵o̵_̵i̵n̵s̵e̵r̵t̵_̵r̵i̵g̵h̵t̵F̲i̲n̲s̲e̲t̲.̲i̲n̲s̲e̲r̲t̲_̲r̲i̲g̲h̲t̲_̲I̲o̲o̲
+⚠ [18251/18253] Ran Conjectures.Goldbach.RhSchoenfeldPsi:irArts
+warning: Conjectures\Goldbach\RhSchoenfeldPsi.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [18252/18253] Building Conjectures.Goldbach.ZetaTruncatedExplicitPsi (351ms)
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.Analytic.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.Complex.ExponentialBounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.Normed.Group.InfiniteSum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Complex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.NumberTheory.ArithmeticFunction.VonMangoldt` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.NumberTheory.LSeries.RiemannZeta` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Tactic.GCongr` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Topology.Algebra.InfiniteSum.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.NumberTheory.LSeries.ZetaZeros` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Conjectures\Goldbach\ZetaTruncatedExplicitPsi.lean: imports `Mathlib.Analysis.SpecialFunctions.Log.Deriv` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+error: permission denied (error code: 13)
+  file: E:\dsh-work\gedebahe\lean\.lake\build\ir\Conjectures\Goldbach\ZetaTruncatedExplicitPsi.setup.json
+Some required targets logged failures:
+- Conjectures.Goldbach.ZetaTruncatedExplicitPsi
+error: build failed

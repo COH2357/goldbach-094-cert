@@ -1,0 +1,446 @@
+73:def basePrimes : List Nat := [
+107:def brk {α : Sort u} (x : α) : α := x
+111:def D : Nat := 1000000000000000000000000000000
+115:def baseCover : Nat := 4214809
+119:structure St where
+131:def logIncLo (A h : Nat) : Nat :=
+137:def logIncHi (A h : Nat) : Nat :=
+143:def guardUp (num den point up : Nat) : Bool :=
+150:def guardLow (num den point low : Nat) : Bool :=
+157:def blockStep (num den A h c ppLo ppHi : Nat) (s : St) : Option St :=
+178:def startPos (lo d : Nat) : Nat :=
+277:theorem brk_eq {α : Sort*} (x : α) : brk x = x := rfl
+279:theorem repK_zero (x s : ℕ) : repK 0 x s = x := rfl
+281:theorem repK_succ (k x s : ℕ) : repK (k + 1) x s = repK k (x ||| (x <<< s)) (s + s) := rfl
+285:theorem testBit_repK (k : ℕ) : ∀ x s i : ℕ,
+326:theorem patK_testBit {L d i : ℕ} (hd : 0 < d) :
+343:theorem combK_testBit {lo L d i : ℕ} (hd : 0 < d) (hi : i < L) :
+360:theorem startPos_of_le {lo d : ℕ} (h : lo ≤ d * d) : startPos lo d = (d * d - lo) / 2 := by
+364:theorem startPos_of_lt {lo d : ℕ} (h : d * d < lo) :
+373:theorem startPos_spec {lo d : ℕ} (hlo : lo % 2 = 1) (hd : d % 2 = 1) (i : ℕ) :
+436:theorem sieveK_nil (lo L hi top acc : ℕ) (E : List (ℕ × ℕ)) :
+439:theorem sieveK_cons_stop {lo L hi top d acc : ℕ} {ds : List ℕ} {E : List (ℕ × ℕ)}
+446:theorem sieveK_cons_go {lo L hi top d acc : ℕ} {ds : List ℕ} {E : List (ℕ × ℕ)}
+462:theorem sieveK_fst_testBit {lo L hi top : ℕ} : ∀ (l : List ℕ), l.Pairwise (· < ·) →
+497:theorem not_prime_iff_crossed {l : List ℕ} {hi n : ℕ}
+520:theorem sieve_testBit_iff_prime {lo L hi top : ℕ} {l : List ℕ} {E : List (ℕ × ℕ)}
+538:theorem primeBits_testBit {lo L hi top : ℕ} {l : List ℕ} {E : List (ℕ × ℕ)}
+556:theorem primeBitsOf_testBit {lo L hi top : ℕ} {l : List ℕ} {E : List (ℕ × ℕ)}
+572:def fld (t x k : ℕ) : ℕ := (x >>> (t * k)) % 2 ^ t
+576:def cnt (x a n : ℕ) : ℕ := ∑ j ∈ Finset.range n, (x.testBit (a + j)).toNat
+578:theorem cnt_add (x a n m : ℕ) : cnt x a (n + m) = cnt x a n + cnt x (a + n) m := by
+582:theorem cnt_le (x a n : ℕ) : cnt x a n ≤ n := by
+588:theorem fld_one (x k : ℕ) : fld 1 x k = cnt x k 1 := by
+593:theorem fld_shiftRight (t x k : ℕ) : fld t (x >>> t) k = fld t x (k + 1) := by
+596:theorem testBit_fld (t x k j : ℕ) :
+602:theorem fld_add (t : ℕ) : ∀ k a b : ℕ, (∀ j ≤ k, fld t a j + fld t b j < 2 ^ t) →
+625:def HalfMask (s C M : ℕ) : Prop := ∀ i < C, M.testBit i = decide (i % (2 * s) < s)
+627:theorem fld_land_mask {s C M x k : ℕ} (hM : HalfMask s C M) (hk : 2 * s * (k + 1) ≤ C) :
+644:theorem fld_shift_land_mask {s C M x k : ℕ} (hM : HalfMask s C M) (hk : 2 * s * (k + 1) ≤ C) :
+650:theorem fld_swar_round {s C M x k : ℕ} (hM : HalfMask s C M) (hk : 2 * s * (k + 1) ≤ C)
+661:theorem halfMask_repK (K s : ℕ) (hs : 0 < s) :
+679:theorem swarK_zero (L x r : ℕ) : swarK L 0 x r = x := rfl
+689:theorem swarRound_eq (L r x : ℕ) : swarRound L r x =
+696:theorem swarK_succ (L w x r : ℕ) : swarK L (w + 1) x r = swarK L w (swarRound L r x) (r + 1) := by
+704:theorem swar_cover (L r : ℕ) :
+716:theorem swarK_fld (L X : ℕ) : ∀ w r x : ℕ,
+748:theorem swarK_block (L X w k : ℕ) (hk : 2 ^ w * (k + 1) ≤ L) :
+761:theorem powsUpK_zero (d q j top : ℕ) (E : List (ℕ × ℕ)) : powsUpK 0 d q j top E = E := rfl
+763:theorem powsUpK_succ (f d q j top : ℕ) (E : List (ℕ × ℕ)) :
+772:theorem powsK_zero (d q j lo top : ℕ) (E : List (ℕ × ℕ)) : powsK 0 d q j lo top E = E := rfl
+774:theorem powsK_succ (f d q j lo top : ℕ) (E : List (ℕ × ℕ)) :
+786:def PowSpec (d j lo top : ℕ) (new : List (ℕ × ℕ)) : Prop :=
+790:theorem powsUpK_spec {d top : ℕ} (hd : 2 ≤ d) : ∀ (f j : ℕ) (E : List (ℕ × ℕ)),
+827:theorem powsK_spec {d lo top : ℕ} (hd : 2 ≤ d) : ∀ (f j : ℕ) (E : List (ℕ × ℕ)),
+864:def PowsOutside (l : List ℕ) (E : List (ℕ × ℕ)) : Prop :=
+867:theorem prime_pow_ne {p q i k : ℕ} (hp : p.Prime) (hq : q.Prime) (hpq : p ≠ q) (hi : 1 ≤ i) :
+875:theorem sieveK_snd_spec {lo L hi top : ℕ} (htop : top < 2 ^ 66) : ∀ (l : List ℕ),
+956:def SignedEndpointSafe (point scaleN numerator denominator : ℕ)
+963:theorem signedEndpointSafe_real_generic
+1043:theorem upperEndpointSafe_real_generic
+1058:theorem lowerEndpointSafe_real_generic
+1073:theorem normalized_error_antitone {C : ℝ} (hC : 0 ≤ C) :
+1082:theorem constant_gap_abs_le {a b x C k : ℝ}
+1112:theorem psi_block_abs_le {a b x k : ℝ}
+1123:theorem psi_block_abs_le_of_guards
+1152:theorem hasSum_log {a : ℝ} (ha : 0 < a) :
+1156:theorem log_term_nonneg {a : ℝ} (ha : 0 < a) (k : ℕ) :
+1158:theorem log_one_add_inv_bounds {a : ℝ} (ha : 0 < a) (K : ℕ) :
+1207:theorem floor_div_le (n m : ℕ) : ((n / m : ℕ) : ℝ) ≤ (n : ℝ) / m := Nat.cast_div_le
+1209:theorem le_floor_div_add_one (n m : ℕ) (hm : 0 < m) : (n : ℝ) / m ≤ ((n / m : ℕ) : ℝ) + 1 := by
+1215:theorem D_pos : (0 : ℝ) < (D : ℝ) := by norm_num [D]
+1217:theorem logInc_bounds {A h : ℕ} (hA : 1 ≤ A) (hh : 1 ≤ h) :
+1281:def Encl (A : ℕ) (s : St) : Prop :=
+1285:theorem psi_natCast (n : ℕ) : Chebyshev.psi n = ∑ m ∈ Ioc 0 n, (Λ m : ℝ) := by
+1288:theorem psi_add_nat (A n : ℕ) :
+1294:theorem vonMangoldt_split (m : ℕ) :
+1305:theorem prime_part_block (A : ℕ) (hA : Even A) (hA2 : 2 ≤ A) : ∀ W : ℕ,
+1321:theorem prime_part_bounds (A W : ℕ) (hA : 1 ≤ A) :
+1343:theorem guardUp_safe {num den point up : ℕ} (h : guardUp num den point up = true) :
+1359:theorem guardLow_safe {num den point low : ℕ} (h : guardLow num den point low = true) :
+1378:theorem blockStep_sound {num den A W c ppLo ppHi : ℕ} {s s' : St}
+1459:structure BaseFacts : Prop where
+1466:def BoundOn (num den a b : ℕ) : Prop :=
+1469:theorem BoundOn.trans {num den a b c : ℕ} (h1 : BoundOn num den a b) (h2 : BoundOn num den b c) :
+1479:theorem ppK_eq (A A' llo lhi : ℕ) : ∀ (E : List (ℕ × ℕ)) (a b : ℕ),
+1505:structure PPExact (E : List (ℕ × ℕ)) (lo top : ℕ) : Prop where
+1510:theorem PPExact.isPP {E : List (ℕ × ℕ)} {lo top : ℕ} (h : PPExact E lo top) {e : ℕ × ℕ}
+1516:theorem PPExact.vonMangoldt {E : List (ℕ × ℕ)} {lo top : ℕ} (h : PPExact E lo top) {e : ℕ × ℕ}
+1526:theorem pp_sum_eq_list {E : List (ℕ × ℕ)} {lo top A A' : ℕ} (h : PPExact E lo top)
+1547:theorem pp_bounds {E : List (ℕ × ℕ)} {lo top A A' llo lhi : ℕ} (h : PPExact E lo top)
+1591:theorem blockLoopK_zero (num den h W mask : ℕ) (E : List (ℕ × ℕ)) (A Y : ℕ) (s : St) :
+1594:theorem blockLoopK_succ (num den h W mask : ℕ) (E : List (ℕ × ℕ)) (B A Y : ℕ) (s : St) :
+1603:theorem blockLoopK_sound {num den W mask lo top : ℕ} {E : List (ℕ × ℕ)} {Y A0 : ℕ}
+1659:theorem cnt_primes {X lo L W k : ℕ} (hX : ∀ i, X.testBit i = true ↔ i < L ∧ (lo + 2 * i).Prime)
+1680:theorem checkSegK_sound (hb : BaseFacts) {num den lo w B : ℕ} {s s' : St}
+1783:theorem seg_chain (hb : BaseFacts) {num den lo w B : ℕ} {s s' : St}
+1800:def Step (a : ℕ) (s : St) (b : ℕ) (t : St) : Prop := Encl a s → Encl b t ∧ BoundOn 47 50 a b
+1802:theorem Step.comp {a b c : ℕ} {s t u : St} (f : Step a s b t) (g : Step b t c u) : Step a s c u :=
+1817:def incrAux : ℕ → ℕ → ℕ
+1820:def isPr (p : ℕ) : Bool :=
+1823:theorem isPr_iff {p : ℕ} (hp : p < 21609) : isPr p = true ↔ p.Prime := by
+1879:def smallK : Bool :=
+1886:theorem chainK_true : chainK basePrimes 0 = true := by decide +kernel
+1887:theorem oddK_true : oddK basePrimes true = true := by decide +kernel
+1888:theorem smallK_true : smallK = true := by decide +kernel
+1889:theorem baseBits_eq : Nat.beq baseBits (encK basePrimes 0) = true := by decide +kernel
+1891:theorem chainK_spec : ∀ (l : List ℕ) (p : ℕ), chainK l p = true →
+1910:theorem oddK_spec : ∀ (l : List ℕ) (b : Bool), oddK l b = true →
+1930:theorem encK_testBit : ∀ (l : List ℕ) (acc i : ℕ),
+1952:theorem smallK_spec (p : ℕ) (hp : p.Prime) (ho : p % 2 = 1) (hp101 : p < 46) : p ∈ basePrimes := by
+1961:theorem baseFacts : BaseFacts := by
+2013:theorem checkSegKShared_eq (num den lo w B : Nat) (s : St) :
+2017:theorem checkSegK_eq_some_of_shared {num den lo w B : Nat} {s t : St}
+2032:theorem walkK_sound (hb : BaseFacts) {num den w B : ℕ} (hnum : 0 < num) (hden : 0 < den)
+2075:def EStep (a : ℕ) (s : St) (b : ℕ) (t : St) : Prop := Encl a s → Encl b t
+2077:theorem EStep.comp {a b c : ℕ} {s t u : St} (f : EStep a s b t) (g : EStep b t c u) :
+2080:theorem estep_of_walk (hb : BaseFacts) {num den w B m lo : ℕ} {s t : St}
+2092:def val6 (A j : ℕ) : ℕ := A + 3 * j + 1 + j % 2
+2094:theorem val6_add (A j k : ℕ) : val6 A (j + 2 * k) = val6 A j + 6 * k := by
+2097:theorem val6_base (b j : ℕ) : val6 (6 * b) j = val6 0 (j + 2 * b) := by
+2100:theorem val6_mod2 (A j : ℕ) (hA : A % 2 = 0) : val6 A j % 2 = 1 := by
+2103:theorem val6_mod3 (A j : ℕ) (hA : A % 3 = 0) : val6 A j % 3 ≠ 0 := by
+2106:theorem repK_seed_testBit {k per j1 j5 i : ℕ} (hper : 0 < per) (h1 : j1 < per) (h5 : j5 < per) :
+2141:theorem pat6XK_testBit {Lp d j1 j5 i : ℕ} (hd : 0 < d) (h1 : j1 < 2 * d) (h5 : j5 < 2 * d)
+2189:def SeedOk (d j1 j5 : ℕ) : Prop :=
+2192:theorem seed_dvd_iff {d j1 j5 : ℕ} (hd : 0 < d) (hc : Nat.Coprime d 6) (hs : SeedOk d j1 j5)
+2236:theorem comb6K_testBit {b L d j1 j5 j : ℕ} (hd : 0 < d) (hc : Nat.Coprime d 6)
+2259:theorem sieve6K_nil (b L hi acc : ℕ) : sieve6K b L hi [] acc = acc := rfl
+2261:theorem sieve6K_cons_stop {b L hi acc : ℕ} {e : ℕ × ℕ × ℕ} {es : List (ℕ × ℕ × ℕ)}
+2268:theorem sieve6K_cons_go {b L hi acc : ℕ} {e : ℕ × ℕ × ℕ} {es : List (ℕ × ℕ × ℕ)}
+2282:theorem sieve6K_testBit {b L hi : ℕ} : ∀ (l : List (ℕ × ℕ × ℕ)),
+2316:structure SeedFacts (tbl : List (ℕ × ℕ × ℕ)) : Prop where
+2321:theorem coprime_six_of_prime {d : ℕ} (hp : d.Prime) (h5 : 5 ≤ d) : Nat.Coprime d 6 := by
+2329:theorem wheel_not_prime_iff {tbl : List (ℕ × ℕ × ℕ)} (hf : SeedFacts tbl) {b hi n : ℕ}
+2358:theorem primeBits6_testBit {tbl : List (ℕ × ℕ × ℕ)} (hf : SeedFacts tbl) {b L hi : ℕ}
+2390:theorem not_prime_of_two_three {m : ℕ} (h3 : 3 < m) (h : m % 2 = 0 ∨ m % 3 = 0) : ¬ m.Prime := by
+2396:theorem prime_part_block6 (A : ℕ) (hA : A % 6 = 0) (hA6 : 6 ≤ A) : ∀ V : ℕ,
+2420:theorem prime_part_block6' (A : ℕ) (hA : A % 6 = 0) (hA6 : 6 ≤ A) (W : ℕ) (hW : W % 2 = 0) :
+2429:theorem prime_part_bounds6 (A W : ℕ) (hA : 1 ≤ A) :
+2455:theorem blockStep_sound6 {num den A W c ppLo ppHi : ℕ} {s s' : St}
+2524:theorem cnt_primes6 {X A L W k : ℕ} (hX : ∀ i, X.testBit i = true ↔ i < L ∧ (val6 A i).Prime)
+2547:theorem blockLoopK_sound6 {num den W mask lo top : ℕ} {E : List (ℕ × ℕ)} {Y A0 : ℕ}
+2613:theorem powsListK_eq (lo L hi top : ℕ) : ∀ (l : List ℕ) (acc : ℕ) (E : List (ℕ × ℕ)),
+2630:theorem powsK_none {d lo top : ℕ} (hd : 1 ≤ d) (E : List (ℕ × ℕ)) : ∀ (f q j : ℕ), top < q →
+2643:theorem powsK_skip {d lo top : ℕ} (hd : 1 ≤ d) (E : List (ℕ × ℕ)) (h1 : d * d < lo)
+2657:theorem powsListK_cons_go {lo top hi d : ℕ} {ds : List ℕ} {E : List (ℕ × ℕ)} (h : d * d ≤ hi) :
+2663:theorem powsListK_cons_stop {lo top hi d : ℕ} {ds : List ℕ} {E : List (ℕ × ℕ)} (h : hi < d * d) :
+2670:theorem powsHighK_eq (lo top hi : ℕ) : ∀ (l : List ℕ), (∀ d ∈ l, 1 ≤ d ∧ top < d * d * d) →
+2703:theorem dropK_eq : ∀ (k : ℕ) (l : List ℕ), dropK k l = l.drop k := by
+2715:theorem powsHighK_skip_one {lo top hi d : ℕ} {ds : List ℕ} (E : List (ℕ × ℕ))
+2726:theorem powsHighK_skip_prefix {lo top hi : ℕ} (rest : List ℕ) (E : List (ℕ × ℕ)) :
+2746:theorem powsSkipHighK_eq {lo top hi k : ℕ} {l : List ℕ} (E : List (ℕ × ℕ))
+2792:theorem powsFast2K_eq (lo top hi k : ℕ) : ∀ (l : List ℕ), l.Pairwise (· < ·) → (∀ d ∈ l, 1 ≤ d) →
+2849:theorem checkSeg6K_sound {tbl : List (ℕ × ℕ × ℕ)} (hb : BaseFacts) (hf : SeedFacts tbl)
+2968:theorem walk6K_sound {tbl : List (ℕ × ℕ × ℕ)} (hb : BaseFacts) (hf : SeedFacts tbl)
+3012:theorem estep_of_walk6 {tbl : List (ℕ × ℕ × ℕ)} (hb : BaseFacts) (hf : SeedFacts tbl)
+3029:theorem seedOkK_spec {e : ℕ × ℕ × ℕ} (h : seedOkK e = true) : SeedOk e.1 e.2.1 e.2.2 := by
+3053:theorem seedMatchK_spec : ∀ (tbl : List (ℕ × ℕ × ℕ)) (ps : List ℕ), seedMatchK tbl ps = true →
+3082:theorem seedFacts_of_match (hb : BaseFacts) {tbl : List (ℕ × ℕ × ℕ)} {ps : List ℕ}
+3121:def seedTable : List (Nat × Nat × Nat) := [
+3176:theorem basePrimes_cons : basePrimes = 3 :: basePrimes.tail := rfl
+3178:theorem seedMatch_true : seedMatchK seedTable basePrimes.tail = true := by decide +kernel
+3180:theorem seedFacts : SeedFacts seedTable :=
+3189:theorem repK_add (a : ℕ) : ∀ (b x s : ℕ),
+3228:theorem pat6Fast_eq_pat6XK {L : ℕ} {e : ℕ × ℕ × ℕ} (hd : 0 < e.1)
+3259:structure C32 where
+3293:def C32.toList (c : C32) : List (Nat × Nat × Nat) :=
+3305:theorem c32Or_testBit (b L acc i : ℕ) (c : C32) :
+3313:theorem sieveRoughC32_testBit {b L : ℕ} : ∀ (l : List C32) (acc i : ℕ),
+3344:def roughChunks : List C32 := [
+3358:def roughPrimesList : List Nat :=
+3362:theorem roughFlat_valid :
+3367:theorem roughFlat_fst_eq :
+3394:def weighted (w : Nat → Nat) (bits : Nat) : Nat → Nat
+3398:theorem weighted_agree (w : Nat → Nat) (a b n : Nat)
+3405:theorem weighted_zero_tail (w : Nat → Nat) (bits m n : Nat) (hm : m ≤ n)
+3425:def Rough (r n : ℕ) : Prop := ∀ d, d.Prime → d ∣ n → r < d
+3427:theorem sorted_primes_injective {p q u v : ℕ} (hp : p.Prime) (_hq : q.Prime)
+3440:theorem product_rough {r p q : ℕ} (hp : p.Prime) (hq : q.Prime)
+3447:theorem factor_of_rough_composite {r n top : ℕ} (hn : 2 ≤ n) (hnt : n ≤ top)
+3482:def primePairs (r a b : ℕ) : Finset (ℕ × ℕ) :=
+3496:theorem mem_primePairs_iff {r a b p q : ℕ} :
+3521:theorem sum_digit_extract {b n k : ℕ} (f : ℕ → ℕ) (hb : 0 < b) (hk : k < n)
+3548:theorem expectedPage_spec {i j : ℕ} (hi : 1 ≤ i) (hlt : i ≤ 2044) (hj : j < 1024) :
+3570:theorem tabTree_get (f : Nat → Nat) (d a i : Nat) :
+3588:theorem firstPageBits_spec {j : ℕ} (hj : j < 1024) :
+3604:theorem certifiedBank_spec {i j : ℕ} (hi : 1 ≤ i) (hj : j < 1024)
+3625:def loTwo : ℕ := 693147180300000000000000000000
+3626:def hiTwo : ℕ := 693147180800000000000000000000
+3628:theorem logTwoBounds : (loTwo:ℝ) ≤ (D:ℝ)*Real.log 2 ∧ (D:ℝ)*Real.log 2 ≤ (hiTwo:ℝ) := by
+3632:def logBaseLo : ℕ → ℕ
+3636:def logBaseHi : ℕ → ℕ
+3640:theorem logBaseBounds (k : ℕ) :
+3658:def logLowTable : ℕ := 0x344b30b844370ccfc8a579b68a00000034177d8c31cc8c4ddcd024613500000033e2f328f70d73bef54156631d00000033ad8a7120cb44d69f808e32fc00000033773beb6333b5c9441fbaa885000000333fffbc51ec880e1f31f0ebe90000003307cd9f8c591f4c487cd3353c00000032ce9ce04f2f99e0b778731840000000329464515aa3836c2e99273ca400000032591a441a4623f07e2f3f93b8000000321cb47ef944117d15c31de3a600000031df2832caceeb850348609e1900000031a069ef2b382c6df7dc96a7fc00000031606d95ba72980d82a90773c5000000311f264c0c42b89fed563cdb3600000030dc866c253ed20443e41bb0c200000030987f7355b8454f37c0159793000000305301ef3c987e18dc78a08744000000300bfd68b3eda8b3abd67c7d7d0000002fc3604c5f174732a9206df3720000002f7917d086e9217ccbe49199660000002f2d0fd7e25240c0575c6ca3060000002edf32d0d9a4554e32c20253df0000002e8f6990bee6c3612183e47f300000002e3d9b2a5df2011091b1e404100000002de9acbf2a7507c2098b8038b20000002d93814a2f50b9b9ed5c9ec5df0000002d3af963b862a5978c758b0a030000002cdff2fc7bfb393a4957d05fb40000002c82490ec9559040cbf7ab601e0000002c21d343f23c703ddca92fa77e0000002bbe658bc35d8b86ecdf700000
+3660:def logHighTable : ℕ := 0x344b30b8cbc23ced42815d17a400000034177d8cb957ba4a58d07497d800000033e2f3297e989f594f038f1c1b00000033ad8a71a8566dc4a5563ea30400000033773bebeabedbb6467482cf02000000333fffbcd977aa993da2a689db0000003307cda013e43e066f43dbb90f00000032ce9ce0d6bab44a3cd5d1d60b00000032946451e22e98f1fc220c24e800000032591a44a1d133e8ad45bf5584000000321cb47f80cf1b22e098ac4fad00000031df28335259edf3e46615162300000031a069efb2c3269bc8c9e938e600000031606d9641fd88c35e57a29b54000000311f264c93cd9e718bb2dd53be00000030dc866cacc9ab45704bc0202100000030987f73dd431006eac09475a1000000305301efc42337f1605eafd090000000300bfd693b784ee7089ed109010000002fc3604ce6a1d6725c0ee997c10000002f7917d10e7395d384ae41c2750000002f2d0fd869dc956c121b7393b70000002edf32d1612e849082020febbf0000002e8f69914670c642ca43b9b9540000002e3d9b2ae57bcf14aad7c3215f0000002de9acbfb1fe9683884dbb9bdc0000002d93814ab6d9fc6cc52562ea5b0000002d3af9643feb8c6417b2c328230000002cdff2fd0383b06646e34b4e560000002c82490f50dd7f146c7586f8da0000002c21d34479c3b78c80ded576af0000002bbe658c4ae403b95b8c000000
+3662:def tableEntry (v k : ℕ) : ℕ := (v >>> (128*k)) &&& (2^128-1)
+3664:theorem tableCorrect (k : ℕ) (hk : k < 32) :
+3668:def logBucketBounds (b m t : ℕ) : ℕ × ℕ :=
+3673:theorem logBucketBounds_sound (b m t : ℕ) (hm : 32 ≤ m) (hm' : m < 64) :
+3697:def gridScale : ℕ := 1048576
+3699:def rawBounds (n : ℕ) : ℕ × ℕ :=
+3704:def absoluteTag (n : ℕ) : ℕ := gridScale * (rawBounds n).1 / D
+3706:def factorTag (n : ℕ) : ℕ := absoluteTag n - 7 * gridScale
+3708:def tagOK (n : ℕ) : Bool :=
+3713:theorem tagOK_sound (n : ℕ) (h : tagOK n = true) :
+3747:def tightOK (n : ℕ) : Bool :=
+3750:theorem tightOK_tag {n : ℕ} (h : tightOK n = true) : tagOK n = true :=
+3753:theorem tightOK_sound (n : ℕ) (h : tightOK n = true) :
+3783:theorem table_width_checked (i : ℕ) (hi : i<32) :
+3788:theorem incr_width {a t : ℕ} (ha : 0<a) (ht : 32*t ≤ a) :
+3808:theorem tightOK_all (n : ℕ) (hn : 2049 ≤ n) (hcap : n ≤ 10001334288) : tightOK n = true := by
+3915:theorem merge_total (s : ℕ) (x y : Piece) :
+3929:def tagWeight (tag : ℕ → ℕ) (s cap a j : ℕ) : ℕ :=
+3932:theorem hits_succ_total (tag : ℕ → ℕ) (s cap a n bits : ℕ) (hn : bits ≠ 0) :
+3960:theorem hits_correct (tag : ℕ → ℕ) (s cap a n bits : ℕ) (bound : bits < 2^n) :
+3997:theorem weighted_sum (f : ℕ → ℕ) (bits n : ℕ) :
+4003:theorem bitsTree_correct (tag : ℕ → ℕ) (s cap d a bits : ℕ) :
+4037:theorem bankTree_total (bank : PrimeBank) (tag : ℕ → ℕ) (s cap depth first : ℕ) :
+4076:def gridPoint (first : ℕ) (z : ℕ × ℕ) : ℕ := 2048*(first+z.1)+1+2*z.2
+4079:theorem certified_bankTree (tag : ℕ → ℕ) (s cap d first : ℕ) (hfirst : 1 ≤ first) (hcap : cap ≤ 4187000) :
+4156:def factorPrimes : Finset ℕ := (Ioc 2388 4187000).filter Nat.Prime
+4161:theorem gridPolynomial_eq (stride : ℕ) :
+4183:structure PackedPage where
+4236:theorem same_true_eq {p q : Piece} (h : same p q = true) : p = q := by
+4500:def pages : PageTree := (.branch (.branch (.branch (.branch (.branch (.branch (.branch (.branch data0 data1) (.branch data2 data3)) (.branch (.branch data4 data5) (.branch data6 data7))) (.branch (.branch (.branch data8 data9) (.branch data10 data11)) (.branch (.branch data12 data13) (.branch data14 data15)))) (.branch (.branch (.branch (.branch data16 data17) (.branch data18 data19)) (.branch (.branch data20 data21) (.branch data22 data23))) (.branch (.branch (.branch data24 data25) (.branch data26 data27)) (.branch (.branch data28 data29) (.branch data30 data31))))) (.branch (.branch (.branch (.branch (.branch data32 data33) (.branch data34 data35)) (.branch (.branch data36 data37) (.branch data38 data39))) (.branch (.branch (.branch data40 data41) (.branch data42 data43)) (.branch (.branch data44 data45) (.branch data46 data47)))) (.branch (.branch (.branch (.branch data48 data49) (.branch data50 data51)) (.branch (.branch data52 data53) (.branch data54 data55))) (.branch (.branch (.branch data56 data57) (.branch data58 data59)) (.branch (.branch data60 data61) (.branch data62 data63)))))) (.branch (.branch (.branch (.branch (.branch (.branch data64 data65) (.branch data66 data67)) (.branch (.branch data68 data69) (.branch data70 data71))) (.branch (.branch (.branch data72 data73) (.branch data74 data75)) (.branch (.branch data76 data77) (.branch data78 data79)))) (.branch (.branch (.branch (.branch data80 data81) (.branch data82 data83)) (.branch (.branch data84 data85) (.branch data86 data87))) (.branch (.branch (.branch data88 data89) (.branch data90 data91)) (.branch (.branch data92 data93) (.branch data94 data95))))) (.branch (.branch (.branch (.branch (.branch data96 data97) (.branch data98 data99)) (.branch (.branch data100 data101) (.branch data102 data103))) (.branch (.branch (.branch data104 data105) (.branch data106 data107)) (.branch (.branch data108 data109) (.branch data110 data111)))) (.branch (.branch (.branch (.branch data112 data113) (.branch data114 data115)) (.branch (.branch data116 data117) (.branch data118 data119))) (.branch (.branch (.branch data120 data121) (.branch data122 data123)) (.branch (.branch data124 data125) (.branch data126 data127))))))) (.branch (.branch (.branch (.branch (.branch (.branch (.branch data128 data129) (.branch data130 data131)) (.branch (.branch data132 data133) (.branch data134 data135))) (.branch (.branch (.branch data136 data137) (.branch data138 data139)) (.branch (.branch data140 data141) (.branch data142 data143)))) (.branch (.branch (.branch (.branch data144 data145) (.branch data146 data147)) (.branch (.branch data148 data149) (.branch data150 data151))) (.branch (.branch (.branch data152 data153) (.branch data154 data155)) (.branch (.branch data156 data157) (.branch data158 data159))))) (.branch (.branch (.branch (.branch (.branch data160 data161) (.branch data162 data163)) (.branch (.branch data164 data165) (.branch data166 data167))) (.branch (.branch (.branch data168 data169) (.branch data170 data171)) (.branch (.branch data172 data173) (.branch data174 data175)))) (.branch (.branch (.branch (.branch data176 data177) (.branch data178 data179)) (.branch (.branch data180 data181) (.branch data182 data183))) (.branch (.branch (.branch data184 data185) (.branch data186 data187)) (.branch (.branch data188 data189) (.branch data190 data191)))))) (.branch (.branch (.branch (.branch (.branch (.branch data192 data193) (.branch data194 data195)) (.branch (.branch data196 data197) (.branch data198 data199))) (.branch (.branch (.branch data200 data201) (.branch data202 data203)) (.branch (.branch data204 data205) (.branch data206 data207)))) (.branch (.branch (.branch (.branch data208 data209) (.branch data210 data211)) (.branch (.branch data212 data213) (.branch data214 data215))) (.branch (.branch (.branch data216 data217) (.branch data218 data219)) (.branch (.branch data220 data221) (.branch data222 data223))))) (.branch (.branch (.branch (.branch (.branch data224 data225) (.branch data226 data227)) (.branch (.branch data228 data229) (.branch data230 data231))) (.branch (.branch (.branch data232 data233) (.branch data234 data235)) (.branch (.branch data236 data237) (.branch data238 data239)))) (.branch (.branch (.branch (.branch data240 data241) (.branch data242 data243)) (.branch (.branch data244 data245) (.branch data246 data247))) (.branch (.branch (.branch data248 data249) (.branch data250 data251)) (.branch (.branch data252 data253) (.branch data254 data255))))))))
+4510:def tagLowerFast (base A t : ℕ) : ℕ :=
+4523:def tagFast (n : ℕ) : ℕ :=
+4531:theorem tagLowerFast_exact (base A t : ℕ) :
+4543:theorem tagFast_exact (n : ℕ) : tagFast n = factorTag n := by
+4552:def cachedFactor (start : ℕ) : ℕ → ℕ :=
+4561:theorem cachedFactor_eq (start n : ℕ) : cachedFactor start n = factorTag n := by
+4595:def PagesAgree (a b : ℕ) : Prop := ∀ i, a ≤ i → i < b → pageTest i = true
+4597:theorem batch_agree (a n : ℕ) (h : pageBatch a n = true) : PagesAgree a (a+n) := by
+4607:theorem PagesAgree.join {a b c : ℕ} (h : PagesAgree a b) (k : PagesAgree b c) : PagesAgree a c := by
+4613:theorem packedTree_eq_actual (d a : ℕ) (h : PagesAgree a (a+2^d)) :
+4907:theorem pages_all : PagesAgree 1 2049 :=
+4912:theorem fastPolynomial_eq : fastPolynomial = PsiLogGrid.gridPolynomial 20 :=
+4927:theorem roughBitsC32_spec {b L j : ℕ} (hL : 33432 ≤ L) :
+4999:theorem wheel_card (P : ℕ → Prop) [DecidablePred P] {A W : ℕ}
+5028:theorem cnt_filtered {X A L W k : ℕ} (P : ℕ → Prop) [DecidablePred P]
+5060:def fieldWidth (w : ℕ) : ℕ := 2 ^ w
+5061:def gridCell (w : ℕ) : ℕ := 3 * fieldWidth w
+5062:def countMask (w : ℕ) : ℕ := 2 ^ (fieldWidth w) - 1
+5063:def segCells (w : ℕ) : ℕ := Nat.shiftRight 1048576 w
+5069:theorem counts_correct (w a n : ℕ) (hw : 0 < w) (ha : a % 6 = 0) (hL : 33432 ≤ fieldWidth w * n) :
+5113:theorem land_65535_of_maskW (w : ℕ) (hw : 4 ≤ w) {y v : ℕ}
+5136:theorem countsW_correct (w a n : ℕ) (hw4 : 4 ≤ w) (hw13 : w ≤ 13) (ha : a % 6 = 0)
+5156:theorem segCells_props (w : ℕ) (hw4 : 4 ≤ w) (hw13 : w ≤ 13) :
+5163:def sumCounts12 : ℕ → ℕ → ℕ
+5167:theorem sumCounts12_eq (n x : ℕ) :
+5182:theorem roughRange_card_sum12 (a n : ℕ) :
+5206:theorem tag_fiber_le_two_of_close_mod6 (s : Finset ℕ) (tag : ℕ → ℕ)
+5225:theorem logarithmic_tag_fiber_le_two_mod6 (s : Finset ℕ) (tag : ℕ → ℕ) (base : ℕ → ℝ)
+5251:def tagPairs (s : Finset ℕ) (tag : ℕ → ℕ) (k : ℕ) : Finset (ℕ × ℕ) :=
+5253:theorem tagPairs_card_le_fibers (s : Finset ℕ) (tag : ℕ → ℕ) (C k : ℕ)
+5285:theorem factor_mem_bounds {p : ℕ} (h : p ∈ factorPrimes) : (2388 < p ∧ p ≤ 4187000) ∧ p.Prime := by
+5293:theorem factorPrimes_card_bound : factorPrimes.card ≤ 431514 := by
+5321:theorem checked_factorTag_fiber_card (k : ℕ) : (factorPrimes.filter fun p => factorTag p = k).card ≤ 2 := by
+5365:def orderedPairs (r a b : ℕ) : Finset (ℕ × ℕ) :=
+5368:theorem mem_orderedPairs_iff {r a b p q : ℕ} :
+5389:theorem ordered_mass_parts (r a b : ℕ) (g : ℕ → ℝ) :
+5407:theorem orderedPairs_pool (s : Finset ℕ) {r a b cap : ℕ}
+5499:theorem psi_increment_ordered {r a b : ℕ} (hab : a ≤ b) (hra : r ≤ a)
+5535:theorem missedPowers_mono {r a b c : ℕ} (_hab : a ≤ b) (hbc : b ≤ c) :
+5571:theorem seedEnclosure0 : Encl 128 ⟨124838529240075645240745917318467, 128306761189240683269584807176939, 4851882988568819927087393629155, 4852034207534705965413867676380⟩ := by
+5580:theorem seedEnclosure1 : Encl 1024 ⟨1022229310902384215726360648648248, 1027142639648616114922900655862030, 6931324530248309924189725301111, 6931475749214541907726946159222⟩ := by
+5589:theorem seedEnclosure2 : Encl 4096 ⟨4103005615974022234543813961323295, 4109437749890526492092882677907622, 8317618891368200458464701035623, 8317770110334432526561625484034⟩ := by
+5594:theorem seedTight : Encl 4096 ⟨4103005615974022234543813961323295, 4109437749890526492092882677907622, 8317766166718800000000000000000, 8317766166720000000000000000000⟩ := by
+5699:theorem lowStartSeedLo : (4210891930295999517950050550759691124 : ℝ) ≤ D * Chebyshev.psi (4210704 : ℕ) := by
+5703:theorem lowStartSeedHi : D * Chebyshev.psi (4210704 : ℕ) ≤ (4211114548097858413130562475753662343 : ℝ) := by
+5715:def lo : ℕ := 4210704
+5716:def initialLo : ℕ := 8830880433404
+5717:def initialHi : ℕ := 8831347296773
+5719:def loRoot : ℕ → ℕ
+5758:def powWeightLo (p : ℕ) : ℕ :=
+5761:def powWeightHi (p : ℕ) : ℕ :=
+5773:theorem powWeight_sound (p : ℕ) (hp : p.Prime) (hp_le : p ≤ 2388) :
+5822:def sumRangePrimes (w : ℕ → ℕ) (a : ℕ) : ℕ → ℕ
+5829:theorem sumRangePrimes_eq (w : ℕ → ℕ) (a n : ℕ) :
+5844:theorem sumRangePrimes_Ioc (w : ℕ → ℕ) (a b : ℕ) :
+5853:def powSum (hiR w : ℕ → ℕ) : ℕ → ℕ
+5861:theorem powSum_eq (hiR w : ℕ → ℕ) (m : ℕ) :
+5875:def PowBounds (M pLo pHi : ℕ) : Prop :=
+5879:def PowWindow (loM hiM pLo pHi : ℕ) : Prop :=
+5884:theorem missedPowers_bounds (M pLo pHi : ℕ) (hiR : ℕ → ℕ)
+6014:def hiRootMs0 : ℕ → ℕ
+6053:theorem msPow0 : PowBounds 98582544 1452791292 1612175280 :=
+6058:def hiRootMs1 : ℕ → ℕ
+6097:theorem msPow1 : PowBounds 155205648 1637571842 1822121718 :=
+6102:def hiRootMs2 : ℕ → ℕ
+6141:theorem msPow2 : PowBounds 255868944 1869436326 2070763490 :=
+6146:def hiRootMs3 : ℕ → ℕ
+6185:theorem msPow3 : PowBounds 457195536 2207355728 2442237428 :=
+6190:def hiRootMs4 : ℕ → ℕ
+6229:theorem msPow4 : PowBounds 708853776 2503694782 2755353786 :=
+6234:def hiRootMs5 : ℕ → ℕ
+6273:theorem msPow5 : PowBounds 998260752 2743767084 3020591984 :=
+6278:def hiRootMs6 : ℕ → ℕ
+6317:theorem msPow6 : PowBounds 1998602256 3383800668 3694180184 :=
+6322:def hiRootMs7 : ℕ → ℕ
+6361:theorem msPow7 : PowBounds 3999285264 4184307980 4528242152 :=
+6366:def hiRootMs8 : ℕ → ℕ
+6405:theorem msPow8 : PowBounds 7000309776 4949055660 5318155864 :=
+6410:def hiRootMs9 : ℕ → ℕ
+6449:theorem msPow9 : PowBounds 10001334288 5534113994 5911602958 :=
+6453:theorem powWin0 : PowWindow 98582544 155205648 1452791292 1822121718 :=
+6455:theorem powWin1 : PowWindow 155205648 255868944 1637571842 2070763490 :=
+6457:theorem powWin2 : PowWindow 255868944 457195536 1869436326 2442237428 :=
+6459:theorem powWin3 : PowWindow 457195536 708853776 2207355728 2755353786 :=
+6461:theorem powWin4 : PowWindow 708853776 998260752 2503694782 3020591984 :=
+6463:theorem powWin5 : PowWindow 998260752 1998602256 2743767084 3694180184 :=
+6465:theorem powWin6 : PowWindow 1998602256 3999285264 3383800668 4528242152 :=
+6467:theorem powWin7 : PowWindow 3999285264 7000309776 4184307980 5318155864 :=
+6469:theorem powWin8 : PowWindow 7000309776 10001334288 4949055660 5911602958 :=
+6480:def orderedTag (t : ℕ × ℕ) := factorTag t.1 + factorTag t.2
+6482:def weightedPrefix (b k : ℕ) : ℕ :=
+6489:theorem weightedPrefix_eq (b k : ℕ) : weightedPrefix b k =
+6494:theorem tight_pair (allOK : ∀ p ∈ factorPrimes, tightOK p = true)
+6515:def cLo : ℕ := 34393293
+6517:def inflateMass (c : ℕ) : ℕ :=
+6520:theorem inflateMass_spec (c : ℕ) :
+6590:theorem logMass_lower_direct (allOK : ∀ p ∈ factorPrimes, tightOK p = true)
+6661:theorem logMass_upper_direct (allOK : ∀ p ∈ factorPrimes, tightOK p = true)
+6671:theorem ordered_mass_by_difference {a b : ℕ} (hab : a ≤ b) (hmax : b ≤ 10001334288) :
+6704:theorem logMassTo_lo : logMassTo lo = 0 := by
+6731:theorem psi_upper_from_mass {n pHi : ℕ} {lower : ℝ} (hlow : lo ≤ n) (hhigh : n ≤ 10001334288)
+6743:theorem psi_lower_from_mass {n pLo : ℕ} {upper : ℝ} (hlow : lo ≤ n) (hhigh : n ≤ 10001334288)
+6771:def digit (x stride k : ℕ) : ℕ := (x >>> (stride*k)) &&& (2^stride-1)
+6773:def digitPage (x stride start len : ℕ) : ℕ :=
+6776:theorem digitPage_spec (x stride start len j : ℕ) (hj : j < len) :
+6788:def atomCode {α : Type*} (s : Finset α) (tag : α → ℕ) (stride : ℕ) : ℕ :=
+6791:def repOnes (stride n : ℕ) : ℕ :=
+6794:theorem repOnes_eq (stride n : ℕ) (hs : 0 < stride) :
+6799:theorem atom_digit {α : Type*} (s : Finset α) (tag : α → ℕ) (stride k : ℕ)
+6818:theorem atom_mul_ones {α : Type*} (s : Finset α) (tag : α → ℕ) (stride n : ℕ)
+6825:theorem prefix_digit {α : Type*} (s : Finset α) (tag : α → ℕ) (stride n k : ℕ)
+6858:theorem weighted_prefix_digit {α : Type*} (s : Finset α) (tag : α → ℕ) (stride n k : ℕ)
+6914:theorem sumFields_eq (P stride n : ℕ) :
+6925:theorem getPage_eq (x stride start len : ℕ) :
+6937:def laneMask (w n : ℕ) : ℕ := repOnes (4*w) n * (2^w-1)
+6938:def laneCode (x w j n : ℕ) : ℕ := (x >>> (w*j)) &&& laneMask w n
+6940:theorem digit_and (x y width k : ℕ) :
+6946:theorem digit_ext {x y width : ℕ} (hw : 0 < width)
+6954:theorem laneMask_digit {w n k : ℕ} (hw : 0 < w) :
+6978:theorem laneCode_digit {x w n j k : ℕ} (hw : 0<w) :
+6997:def laneAtoms {α : Type*} (s : Finset α) (tag : α → ℕ) (j n : ℕ) : Finset α :=
+7000:theorem laneCode_atoms {α : Type*} (s : Finset α) (tag : α → ℕ) (w n j : ℕ)
+7032:theorem lane_totals {α : Type*} (s : Finset α) (tag : α → ℕ) (n k : ℕ)
+7083:theorem lane_read {α : Type*} (s : Finset α) (tag : α → ℕ) (w n j k : ℕ)
+7102:theorem four_lanes_read {α : Type*} (s : Finset α) (tag : α → ℕ) (w n k : ℕ)
+7129:theorem digitPage_zero (x s n : ℕ) :
+7133:theorem clip_sumFields_digit (x s n k : ℕ) (hk : k<n) :
+7152:def optBind {α β : Type} (x : Option α) (f : α → Option β) : Option β :=
+7155:theorem optBind_eq_some {α β : Type} {x : Option α} {f : α → Option β} {y : β}
+7191:def curvePageTree : CurvePageTree := (.branch (.branch (.branch (.branch (.branch curveBranch0 curveBranch1) (.branch curveBranch2 curveBranch3)) (.branch (.branch curveBranch4 curveBranch5) (.branch curveBranch6 curveBranch7))) (.branch (.branch (.branch curveBranch8 curveBranch9) (.branch curveBranch10 curveBranch11)) (.branch (.branch curveBranch12 curveBranch13) (.branch curveBranch14 curveBranch15)))) (.branch (.branch (.branch (.branch curveBranch16 curveBranch17) (.branch curveBranch18 (.leaf 0))) (.branch (.branch (.leaf 0) (.leaf 0)) (.branch (.leaf 0) (.leaf 0)))) (.branch (.branch (.branch (.leaf 0) (.leaf 0)) (.branch (.leaf 0) (.leaf 0))) (.branch (.branch (.leaf 0) (.leaf 0)) (.branch (.leaf 0) (.leaf 0))))))
+7193:def firstCurvePage : Nat := 17792
+7194:def lastCurvePage : Nat := 36991
+7204:theorem curveRecordOf_zero (ct : CurvePageTree) : curveRecordOf ct 0 = 0 := by
+7208:theorem curveRecord_zero : curveRecord 0 = 0 := curveRecordOf_zero curvePageTree
+7210:def evalCurveRecordLo (record j : Nat) : Nat :=
+7215:def evalCurveRecordHi (record j : Nat) : Nat :=
+7228:theorem evalCurveRecordLo_curveRecordOf (ct : CurvePageTree) (k : ℕ) :
+7231:theorem evalCurveRecordHi_curveRecordOf (ct : CurvePageTree) (k : ℕ) :
+7234:theorem evalCurveRecordLo_curveRecord (k : ℕ) :
+7238:theorem evalCurveRecordHi_curveRecord (k : ℕ) :
+7242:def curveWeight (i : Nat) : Nat := Nat.add 14680064 i
+7246:def stripDigits (x offset length : Nat) : Nat :=
+7293:def massPrefix (d : ℕ → ℕ) (n : ℕ) : ℕ := ∑ i ∈ range n, curveWeight i * d i
+7295:theorem massPrefix_succ (d : ℕ → ℕ) (n : ℕ) :
+7299:theorem stripDigits_spec (x start len j : ℕ) (hj : j < len) :
+7307:theorem digit_one_shift (x j : ℕ) :
+7313:theorem guardedResult_some {b : Bool} {x : Option Nat} {t : Nat} (h : guardedResult b x = some t) :
+7348:theorem auditRow_step (step gapS n w lo x m : ℕ) :
+7356:theorem row_sound (ct : CurvePageTree) (d : ℕ → ℕ) (p n : ℕ) :
+7410:theorem auditSub_step (step gapS dep w lo x m : ℕ) :
+7423:theorem sub_sound (ct : CurvePageTree) (d : ℕ → ℕ) (p dep : ℕ) :
+7483:theorem page_sound (ct : CurvePageTree) (d : ℕ → ℕ) (p x t : ℕ)
+7497:theorem auditTreeOf_step (ct : CurvePageTree) (depth p x m : ℕ) :
+7508:theorem tree_sound (ct : CurvePageTree) (d : ℕ → ℕ) (depth : ℕ) :
+7543:def beginTag : ℕ := 4554752
+7544:def beforeCount : ℕ := 2149421
+7545:def beforeMoment : ℕ := 8408236688576
+7546:def beforeMass : ℕ := 39961874531520
+7562:def freq {α : Type*} (s : Finset α) (tag : α → ℕ) (i : ℕ) : ℕ :=
+7565:theorem massPrefix_atoms {α : Type*} (s : Finset α) (tag : α → ℕ) (k : ℕ) :
+7585:theorem initialStats_semantics {α : Type*} (s : Finset α) (tag : α → ℕ)
+7603:def curveMassAt : Nat → Nat
+7687:theorem curveLowerOf_zero_of_outside (ct : CurvePageTree) (k : ℕ)
+7708:def PartVerified (ct : CurvePageTree) (raw j : ℕ) : Prop :=
+7712:theorem verifiedCurveBothOf {α : Type*} (ct : CurvePageTree) (s : Finset α) (tag : α → ℕ)
+7785:theorem ordered_atom_eq : atomCode (factorPrimes ×ˢ factorPrimes) orderedTag 20 = fastPolynomial ^ 2 := by
+7791:theorem ordered_freq_small (k : ℕ) : freq (factorPrimes ×ˢ factorPrimes) orderedTag k < 2 ^ 20 := by
+7797:theorem ordered_count_wide : (factorPrimes ×ˢ factorPrimes).card * 1138688 < 2 ^ 80 := by
+7819:theorem curve_both_of_packed
+7860:theorem segmentGoodChunkOf_spec (ct : CurvePageTree) (win start offset : ℕ)
+7869:theorem goodWindowChunkOf_spec (ct : CurvePageTree) (win start count : ℕ)
+7910:theorem checkCurveChunkOf_spec (ct : CurvePageTree) (x start count : ℕ)
+7917:theorem checkCurveInitAndChunkOf_spec (ct : CurvePageTree) (x start count : ℕ)
+8077:theorem curveAudit_verified :
+8111:def AllTags : Prop := ∀ n, anchor ≤ n → n ≤ top → tightOK n = true
+8113:def DualState (a qLo qHi : ℕ) : Prop :=
+8117:def RangeBoth (a b : ℕ) : Prop :=
+8120:theorem RangeBoth.comp {a b c : ℕ} (h : RangeBoth a b) (g : RangeBoth b c) : RangeBoth a c := by
+8126:theorem firstDualState : DualState anchor initialLo initialHi := by
+8130:theorem roughWeight_add {a b : ℕ} (ha : anchor ≤ a) (hab : a ≤ b) :
+8136:def guardConstSq : ℕ := 9715284743028736
+8138:theorem guardConstSq_eq : (guardConstSq : ℝ) = (2 * (gridScale : ℝ) * 47) ^ 2 := by
+8141:def roomCheckUp (a u : ℕ) : Bool :=
+8147:def roomCheckLo (b l : ℕ) : Bool :=
+8153:theorem roomCheckUp_sound {a u : ℕ} (h : roomCheckUp a u = true) :
+8185:theorem roomCheckLo_sound {b l : ℕ} (h : roomCheckLo b l = true) :
+8222:def DualPreStep (a qLo qHi b zLo zHi : ℕ) : Prop :=
+8225:theorem DualPreStep.comp {a b c qLo qHi tLo tHi zLo zHi : ℕ}
+8230:def DualGuardStep (a qLo qHi b zLo zHi : ℕ) : Prop :=
+8233:theorem DualGuardStep.comp {a b c qLo qHi tLo tHi zLo zHi : ℕ}
+8248:def fracScale : ℕ := 16777216
+8249:def ceilQuot (x d : ℕ) : ℕ := (x+d-1)/d
+8250:def baseL (A : ℕ) : ℕ := fracScale*gridScale*(rawBounds A).1 / D
+8251:def baseU (A : ℕ) : ℕ := ceilQuot (fracScale*gridScale*(rawBounds A).2) D
+8252:def stepL (B h : ℕ) : ℕ := fracScale*gridScale*h / B
+8253:def stepU (A h : ℕ) : ℕ := ceilQuot (fracScale*gridScale*h) A
+8254:def kApprox (base step j : ℕ) : ℕ := (base+j*step-fracScale/32)/fracScale
+8255:def logUpper (base step j : ℕ) : ℕ := (base+j*step)/fracScale+1
+8257:theorem rawBounds_sound (A : ℕ) (hA : tightOK A = true) :
+8268:theorem log_secant_bounds {a b B : ℝ} (ha : 0<a) (hab : a≤b) (hbB : b≤B) :
+8293:theorem line_scaled_bounds (A B h j : ℕ) (ha : 0<A) (hend : A+j*h≤B)
+8349:theorem bump_lower {a b qLo hits lower : ℕ} (ha : anchor ≤ a) (hab : a ≤ b)
+8369:theorem bump_upper {a b qHi hits upper : ℕ} (ha : anchor ≤ a) (hab : a ≤ b)
+8403:theorem room_both (allOK : FactorsExact) (hc : CurveFitsBoth)
+8507:theorem scanPreExactW_sound (htags : AllTags) (shift span n : ℕ) :
+8614:theorem preExact_stepW (ht : AllTags) (w : ℕ) (hw4 : 4 ≤ w) (hw13 : w ≤ 13) (m : ℕ) :
+8690:theorem scanPreAffineW_sound (shift span A B : ℕ) (hApos : 0 < A) (hAok : tightOK A = true)
+8793:theorem preAffine_stepW (ht : AllTags) (w : ℕ) (hw4 : 4 ≤ w) (hw13 : w ≤ 13) (m : ℕ) :
+8823:def guardCellOkRec (pLo pHi a b Xn pHiIdx rLo jLo rHi jHi qLo qHi' : ℕ) : Bool :=
+8829:theorem guardCellOkRec_sound (allOK : FactorsExact) (hc : CurveFitsBoth)
+8858:def boolGuard {α : Type} (b : Bool) (x : Option α) : Option α :=
+8861:theorem boolGuard_eq_some {α : Type} {b : Bool} {x : Option α} {y : α}
+8867:def cachedLookup (f : ℕ → ℕ) (p pC rC : ℕ) : ℕ :=
+8921:theorem scanGuardAffineW_sound (allOK : FactorsExact) (hc : CurveFitsBoth)
+9124:theorem guard_stepW (hp : FactorsExact) (hc : CurveFitsBoth) (ht : AllTags)
+9156:def firstBits (x bits : ℕ) : ℕ := Nat.land x (Nat.sub (Nat.shiftLeft 1 bits) 1)
+9158:theorem firstBits_read (x bits width i : ℕ) (h : width * i + 16 ≤ bits) :
+9307:theorem guard_stripW (hp : FactorsExact) (hc : CurveFitsBoth) (ht : AllTags)
+9351:theorem allPreSteps (ht : AllTags) :
+9912:theorem allGuardSteps (hp : FactorsExact) (hc : CurveFitsBoth) (ht : AllTags) :
+9924:theorem Conjectures.Cuts.Taska94d632967570e9e5d4aeac8 :

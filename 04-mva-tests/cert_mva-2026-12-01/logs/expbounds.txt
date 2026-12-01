@@ -1,0 +1,11 @@
+<lean-cache>\packages\mathlib\Mathlib\Analysis\Complex\ExponentialBounds.lean:38:theorem exp_one_gt_d9 : 2.7182818283 < exp 1 :=
+<lean-cache>\packages\mathlib\Mathlib\Analysis\Complex\ExponentialBounds.lean:41:theorem exp_one_lt_d9 : exp 1 < 2.7182818286 :=
+<lean-cache>\packages\mathlib\Mathlib\Analysis\Complex\ExponentialBounds.lean:45:  lt_trans (by norm_num) exp_one_gt_d9
+<lean-cache>\packages\mathlib\Mathlib\Analysis\Complex\ExponentialBounds.lean:48:  lt_trans exp_one_lt_d9 (by norm_num)
+<lean-cache>\packages\mathlib\Mathlib\Analysis\Complex\ExponentialBounds.lean:58:  grw [← exp_one_gt_d9]
+<lean-cache>\packages\mathlib\Mathlib\Analysis\Complex\ExponentialBounds.lean:86:theorem log_two_gt_d9 : 0.6931471803 < log 2 :=
+<lean-cache>\packages\mathlib\Mathlib\Combinatorics\Additive\AP\Three\Behrend.lean:288:  · linarith [exp_one_gt_d9]
+<lean-cache>\packages\mathlib\Mathlib\Combinatorics\Additive\AP\Three\Behrend.lean:289:  rw [sub_pos, div_lt_one] <;> exact exp_one_gt_d9.trans' (by norm_num)
+<lean-cache>\packages\mathlib\Mathlib\Combinatorics\Additive\AP\Three\Behrend.lean:368:      exact (exp_one_lt_d9.le.trans <| by norm_num).trans (cast_le.2 hN₃)
+<lean-cache>\packages\mathlib\Mathlib\NumberTheory\Harmonic\EulerMascheroni.lean:108:  have := rpow_lt_rpow (exp_pos _).le exp_one_lt_d9 (by simp : (0 : ℝ) < 107 / 60)
+<lean-cache>\packages\mathlib\Mathlib\NumberTheory\Harmonic\ZetaAsymp.lean:451:    exact (lt_trans Real.exp_one_lt_d9 (by norm_num)).trans_le

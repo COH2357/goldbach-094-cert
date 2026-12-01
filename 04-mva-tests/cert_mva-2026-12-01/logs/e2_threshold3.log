@@ -1,0 +1,101 @@
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:15:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:58:63: error: unsolved goals
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 30
+hTpos : 0 < T
+hsq : √(10 ^ 19) ^ 2 = 10 ^ 19
+hnn : 0 ≤ √(10 ^ 19)
+hsqrt : √(10 ^ 19) ≤ 10 ^ 10
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 19) ^ 2
+hcase : T ≤ 10 ^ 29
+hlo : 2 * (10 ^ 19) ^ 2 * 5 / 10 ^ 29 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+⊢ 2 * 10 ^ 361 * 5 / 100000000000000000000000000000 = 10000000000
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:59:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 * 10 ^ 19 ^ 2 * 5 / 10 ^ 29
+in the target expression
+  2 * (10 ^ 19) ^ 2 * 5 / 10 ^ 29 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+
+case inl
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 30
+hTpos : 0 < T
+hsq : √(10 ^ 19) ^ 2 = 10 ^ 19
+hnn : 0 ≤ √(10 ^ 19)
+hsqrt : √(10 ^ 19) ≤ 10 ^ 10
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 19) ^ 2
+hcase : T ≤ 10 ^ 29
+hlo : 2 * (10 ^ 19) ^ 2 * 5 / 10 ^ 29 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+hv : 2 * 10 ^ 19 ^ 2 * 5 / 10 ^ 29 = 10 ^ 10
+⊢ 0.94 * √(10 ^ 19) < 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:64:69: error: unsolved goals
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 30
+hTpos : 0 < T
+hsq : √(10 ^ 19) ^ 2 = 10 ^ 19
+hnn : 0 ≤ √(10 ^ 19)
+hsqrt : √(10 ^ 19) ≤ 10 ^ 10
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 19) ^ 2
+hcase : 10 ^ 29 ≤ T
+hlog : 63 ≤ Real.log T + 5
+hlo : 2 * (10 ^ 19) ^ 2 * 63 / 10 ^ 30 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+⊢ 2 * 10 ^ 361 * 63 / 1000000000000000000000000000000 = 12600000000
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:65:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 * 10 ^ 19 ^ 2 * 63 / 10 ^ 30
+in the target expression
+  2 * (10 ^ 19) ^ 2 * 63 / 10 ^ 30 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+
+case inr
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 30
+hTpos : 0 < T
+hsq : √(10 ^ 19) ^ 2 = 10 ^ 19
+hnn : 0 ≤ √(10 ^ 19)
+hsqrt : √(10 ^ 19) ≤ 10 ^ 10
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 19) ^ 2
+hcase : 10 ^ 29 ≤ T
+hlog : 63 ≤ Real.log T + 5
+hlo : 2 * (10 ^ 19) ^ 2 * 63 / 10 ^ 30 ≤ 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+hv : 2 * 10 ^ 19 ^ 2 * 63 / 10 ^ 30 = 126 * 10 ^ 8
+⊢ 0.94 * √(10 ^ 19) < 2 * (10 ^ 19) ^ 2 * (Real.log T + 5) / T
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:83:60: error: unsolved goals
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 16
+hTpos : 0 < T
+hsq : √(10 ^ 10) ^ 2 = 10 ^ 10
+hnn : 0 ≤ √(10 ^ 10)
+hsqrt : √(10 ^ 10) ≤ 10 ^ 5
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 10) ^ 2
+hlo : 2 * (10 ^ 10) ^ 2 * 5 / 10 ^ 16 ≤ 2 * (10 ^ 10) ^ 2 * (Real.log T + 5) / T
+⊢ False
+E:\dsh-work\gedebahe\_scratch\cert_mva\lean\e2_threshold.lean:84:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+  2 * 10 ^ 10 ^ 2 * 5 / 10 ^ 16
+in the target expression
+  2 * (10 ^ 10) ^ 2 * 5 / 10 ^ 16 ≤ 2 * (10 ^ 10) ^ 2 * (Real.log T + 5) / T
+
+T : ℝ
+h3 : 3 ≤ T
+hT : T ≤ 10 ^ 16
+hTpos : 0 < T
+hsq : √(10 ^ 10) ^ 2 = 10 ^ 10
+hnn : 0 ≤ √(10 ^ 10)
+hsqrt : √(10 ^ 10) ≤ 10 ^ 5
+hlog0 : 0 ≤ Real.log T
+hA : 0 ≤ 2 * (10 ^ 10) ^ 2
+hlo : 2 * (10 ^ 10) ^ 2 * 5 / 10 ^ 16 ≤ 2 * (10 ^ 10) ^ 2 * (Real.log T + 5) / T
+hv : 2 * 10 ^ 10 ^ 2 * 5 / 10 ^ 16 = 10 ^ 5
+⊢ 0.94 * √(10 ^ 10) < 2 * (10 ^ 10) ^ 2 * (Real.log T + 5) / T
