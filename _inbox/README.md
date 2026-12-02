@@ -1,5 +1,7 @@
 # _inbox（收件箱）
 
+待整理的补充材料有 [Mertens 单侧平滑与打包核验实测](./2026-12-02_contributor_mertens-packed/README.md)，附 `zeros6` 全量数值跑法与 Lean 小窗生成器。
+
 以后收到的补充材料先放这里，整理后再归入 01/02/04/06，并在 `../CHANGELOG.md` 记录。
 
 ## 命名约定
