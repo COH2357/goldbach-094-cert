@@ -2,7 +2,9 @@
 
 ## 2026-12-02
 
-- 收件箱加入 [Mertens 单侧平滑与打包核验实测](./_inbox/2026-12-02_contributor_mertens-packed/README.md)，记录与 Büthe 的差异、批量计时及 `0.94` 的剩余核验条件。
+- 整理 PR #1（feng-ruijie）贡献：`_inbox/2026-12-02_contributor_mertens-packed/` → `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/`，补作者/授权说明与复跑路径（原记录：与 Büthe 的差异、批量计时及 `0.94` 的剩余核验条件）。
+- 新增 `07-contributions/README.md` 与目录约定；`_inbox/README.md` 更新归档流程。
+- `MANIFEST.md` 改为按 Git blob（LF）生成，修正此前 CRLF 工作区导致的尺寸/哈希偏差；`tools/make_manifest.py` 同步更新。
 
 ## 2026-12-01
 
@@ -36,3 +38,4 @@
 | 2026-12-01 | `<goldbach-repo>/_scratch/cert_mva\` | `04-mva-tests/cert_mva-2026-12-01/` |
 | 2026-12-01 | `<goldbach-repo>\resource\`（临时） | `01-literature/`、`02-external-reports/` |
 | 2026-12-01 | `<workspace>\notes\cert_how.md`、`notes\certprompt.md`（副本） | 已删除（以本库为唯一权威） |
+| 2026-12-02 | `_inbox/2026-12-02_contributor_mertens-packed/` | `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/` |

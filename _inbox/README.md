@@ -1,8 +1,8 @@
 # _inbox（收件箱）
 
-待整理的补充材料有 [Mertens 单侧平滑与打包核验实测](./2026-12-02_contributor_mertens-packed/README.md)，附 `zeros6` 全量数值跑法与 Lean 小窗生成器。
+已整理（2026-12-02）：PR #1（feng-ruijie）的 [Mertens 单侧平滑与打包核验实测](../07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/README.md) 已从 `_inbox/` 移入 `07-contributions/`。
 
-以后收到的补充材料先放这里，整理后再归入 01/02/04/06，并在 `../CHANGELOG.md` 记录。
+以后收到的补充材料先放这里，整理后再归入 01/02/04/06/07，并在 `../CHANGELOG.md` 记录。
 
 ## 命名约定
 
@@ -17,7 +17,7 @@ YYYY-MM-DD_<来源>_<主题>.<扩展名>
 
 ## 收到后我会做什么
 
-1. 判断类别（文献 → 01；外部报告 → 02；实测结果 → 04；平台盘点 → 06）；
+1. 判断类别（文献 → 01；外部报告 → 02；实测结果 → 04；平台盘点 → 06；外部贡献的材料+代码 → 07）；
 2. 重命名并移动到对应目录；
 3. 更新 `CHANGELOG.md` 与 `MANIFEST.md`；
 4. 若影响结论（如报告三给出新的可行路线），同步更新 `README.md` / `CROSS-CHECK.md` / `ONE-PAGER.md`。

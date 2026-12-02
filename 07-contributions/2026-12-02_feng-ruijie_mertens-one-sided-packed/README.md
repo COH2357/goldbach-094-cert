@@ -1,5 +1,9 @@
 # Mertens 单侧平滑与打包核验实测
 
+> 贡献者：feng-ruijie（GitHub PR #1，2026-12-02 合并）。
+> 性质：外部贡献的实验记录与代码；维护者尚未独立复核全部数值结论，本文不改变本库 §0 的“纯内核 0.94 = NO-GO”结论。
+> 授权：随本仓库以 CC BY 4.0 归档，引用请注明作者；如作者另有声明，以作者声明为准。
+
 对应的公开练习是 $10^{12}<x\le10^{14}$ 上的 Mertens 下界。已有 Lean 归约把它化为零点区间表和有限谱和上界。这里给出数学路线、全量数值实验和可生成的 Lean 内核样本，供后续研究 `0.94` 的单侧子题。 [题台命题](https://www.goldbach.tech/api/task?lemma=L-goldbach-cut-ac47ff306746681c7cc0ecdc) · [通用 Lean 组件与复跑说明](https://github.com/Crescent12138/goldbach-grh-circle-toolkit/pull/82)
 
 ## 与 Büthe 的差异和节省的工作量
@@ -34,7 +38,7 @@ K_{a,p}(z)=\frac{p}{1-a^p}\frac{1-a^{z+p}}{z+p}.
 采用 Node.js、支持 `__int128` 的 C++20 编译器和 GNU MP。`bundle` 为本目录的绝对路径。输出放在临时目录，使用 Lean 4.36.0。Odlyzko 原始表约 36 MB，SHA-256 为 `2ef7b752c2f17405222e670a61098250c8e4e09047f823f41e2b41a7b378e7c6`。 [原始零点表](https://www-users.cse.umn.edu/~odlyzko/zeta_tables/)
 
 ```sh
-bundle=/path/to/goldbach-094-cert/_inbox/2026-12-02_contributor_mertens-packed
+bundle=/path/to/goldbach-094-cert/07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed
 work=$(mktemp -d)
 curl -fL https://www-users.cse.umn.edu/~odlyzko/zeta_tables/zeros6 -o "$work/zeros6.txt"
 sha256sum "$work/zeros6.txt"

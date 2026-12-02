@@ -9,8 +9,9 @@
 | `01-literature/Buthe2015_PhD-thesis_data-and-appendices.pdf` 与 `..._data.zip`、解包目录 | 上述博士论文的附录 B 数据（`psi-bounds6` 输出、参数、`NPiX` 数据） | 同上（论文附带数据）；请按该库条款使用 |
 | `02-external-reports/Gemini_report1_...md`、`Gemini_report2_...md` | 由 Gemini（外部 AI）生成，用户提供 | 用户所有；引用请注明为 AI 生成的分析稿 |
 | `02-external-reports/literature-review_2026-11-30_beyond-0.94-paths.md` | 用户/前序 agent 整理 | 用户所有 |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/` | feng-ruijie（外部贡献，PR #1） | 随本仓库以 CC BY 4.0 归档并注明作者；如作者另有声明，以作者声明为准 |
 
-项目自身内容：`README.md`、`ONE-PAGER.md`、`DISTRIBUTION.md`、`CROSS-CHECK.md`、`CHANGELOG.md`、`MANIFEST.md`、`03-internal-analysis/`、`04-mva-tests/`、`05-prompts/`、`06-lean-assets/`（含平台公开 API 快照）等。
+项目自身内容：`README.md`、`ONE-PAGER.md`、`DISTRIBUTION.md`、`CROSS-CHECK.md`、`CHANGELOG.md`、`MANIFEST.md`、`03-internal-analysis/`、`04-mva-tests/`、`05-prompts/`、`06-lean-assets/`（含平台公开 API 快照）、`07-contributions/README.md` 等；外部贡献材料见上表。
 
 **公开版处理（2026-12-01）**：第三方 PDF/数据已从仓库移出、只留链接；内部绝对路径已脱敏。若要在仓库内重新分发论文 PDF，请先核对许可。
 1. 确认 `01-literature/` 中 PDF/数据的再分发符合各自许可（或改为只放链接 + 本地提取文本）；

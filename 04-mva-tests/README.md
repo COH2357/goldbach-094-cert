@@ -1,5 +1,7 @@
 # 04 MVA 实测结果（用户指派的 agent，2026-12-01）
 
+相关外部贡献：[07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed](../07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/README.md)（Mertens 单侧打包实测；不改变本目录 MVA 结论）。
+
 原始目录：`<goldbach-repo>/_scratch/cert_mva\`（2026-12-01 15:30–16:33 运行）
 现位置：`cert-0.94/04-mva-tests/cert_mva-2026-12-01/`
 

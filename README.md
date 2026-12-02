@@ -2,8 +2,8 @@
 
 > **公开仓库说明（2026-12-01）**：本仓库为公开分享版；第三方论文/数据（Büthe 论文、博士论文、附录数据）**不随仓库分发**，只保留链接与关键数字（见 `01-literature/README.md`）。内部绝对路径已脱敏为 `<workspace>` / `<repo>` 等占位符。本仓库是研究笔记与实测记录，非同行评审论文。
 
-> 最后整理：2026-12-01
-> 状态：**分析完成 / MVA 实测完成 / 外部报告 1+2 已归档 / 原始文献与附录数据已归档**
+> 最后整理：2026-12-02
+> 状态：**分析完成 / MVA 实测完成 / 外部报告 1+2 已归档 / 原始文献与附录数据已归档 / 外部贡献 1 份已归档**
 > 维护：本目录是 0.94 墙项目的**唯一权威资料库**；其它位置的同名文件应视为副本或历史版本。
 
 ---
@@ -56,10 +56,11 @@ cert-0.94/
 ├── 04-mva-tests/              ← 用户 agent 的 MVA 实测（报告、LeAN 代码、生成器、日志）
 ├── 05-prompts/                ← 特化 agent 提示词（certprompt.md，已执行，保留为模板）
 ├── 06-lean-assets/            ← 平台现状盘点（墙题统计、模块清单、verified-imports 快照）
+├── 07-contributions/          ← 外部贡献（报告 + 代码 + 实测；维护者未独立复核全部数值）
 └── _inbox/                    ← 以后收到的补充材料（报告三、新文献、测试结果）放这里
 ```
 
-**推荐阅读顺序**：本 README → `ONE-PAGER.md` → `04-mva-tests/cert_mva-2026-12-01/REPORT.md`（实测细节）→ `03-internal-analysis/cert_how.md`（工程分析）→ `02-external-reports/` 两份报告。
+**推荐阅读顺序**：本 README → `ONE-PAGER.md` → `04-mva-tests/cert_mva-2026-12-01/REPORT.md`（实测细节）→ `03-internal-analysis/cert_how.md`（工程分析）→ `02-external-reports/` 两份报告；外部贡献看 `07-contributions/README.md`（按需）。
 
 ## 4. 四份核心材料的关系
 
@@ -78,12 +79,14 @@ cert-0.94/
 4. **零点表与 0.94 是上下游**：零点表（原料）→ 三角和求值/极值（加工）→ 显式界（成品）。平台没有零点表（只有“计数界”与“存在量词零点集”），Büthe 用的外部零点表不能当公理导入；2015 论文附录数据只有参数/极值日志，**没有零点坐标**。
 5. **唯一门槛是规则**：要么允许“数值引理通道”（数值断言以带签名、有限、可审计的 axiom 形式进入 KProof 公理清单），要么做 verified extraction；否则必须在 Lean 内重跑 ≈1200 CPU 小时的多精度计算（换算到内核 ≈10³–10⁵ CPU 年）。
 6. **Büthe 论文里其它数值有意义**：Theorem 2 的 `ψ/ϑ/li−π/π*/Skewes` 全部由同一 Table 1 + 筛法段 (6.2) + Lemma 1–3 推出；但一次性证书工程（31–51 人周）仍解决不了求值量问题。BKLNW Table 8 有 1.3–2.2% 已知错误风险，不宜作为证书目标。
+7. **外部贡献（2026-12-02）**：`07-contributions/` 归档了 feng-ruijie 的 [Mertens 单侧平滑与打包核验实测](./07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/README.md)；它用两次正紧支撑平均和批量打包整数核验，给出 0.94 单侧子题的吞吐基线，**不改变** §0 的纯内核 NO-GO，数值结论尚待独立复核。
 
 ## 6. 待办 / 收件箱
 
 - [ ] 若组织层面决定推进：先做 **Lemma 1 试点**（`ψ→ϑ`，3–5 人周）+ `Task729763` 端到端，风险最低。
 - [ ] 若决定改规则：按 MVA §2.4 的 6 条清单与中心组沟通（数值引理通道 / verified extraction / 单文件与依赖上限 / 预构建 / 索引白名单 / 数据与算力）。
-- [ ] 以后收到的补充材料请放 `_inbox/`（命名规范见 `_inbox/README.md`），整理后再归入 01/02/04。
+- [ ] 以后收到的补充材料请放 `_inbox/`（命名规范见 `_inbox/README.md`），整理后再归入 01/02/04/06/07。
+- [x] 2026-12-02：PR #1 的 Mertens 单侧打包实测已整理到 `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/`。
 - [ ] 文献缺口：BKLNW 2021 原文（2002.11068）、Platt 零点验证论文、Mossinghoff–Trudgian–Yang 2024、Fiori–Jaskari 等（需要时再补）。
 
 ## 7. 引用与来源

@@ -1,22 +1,24 @@
 # 文件清单（MANIFEST）
 
-生成时间：2026-12-02 01:45:07
+生成时间：2026-12-02 14:32:30
 
 | 路径 | 大小(字节) | SHA-256(前16) |
 |---|---:|---|
 | `.gitattributes` | 261 | `036cca4a94af2393` |
 | `.gitignore` | 204 | `a93a22bcccffb9a8` |
-| `CHANGELOG.md` | 3248 | `8f6aefd7b0361063` |
+| `CHANGELOG.md` | 3719 | `1ad775bda6be083e` |
 | `CROSS-CHECK.md` | 5719 | `5cd6fa94e5980444` |
-| `DISTRIBUTION.md` | 2975 | `acd39e1179c2325e` |
-| `LICENSE.md` | 982 | `d8042875759898c9` |
-| `NOTICE.md` | 2222 | `c70412676882d81e` |
+| `DISTRIBUTION.md` | 3045 | `715a3ea62c3d51ba` |
+| `LICENSE.md` | 1220 | `628fa1183cb7d75f` |
+| `NOTICE.md` | 2494 | `beff273d7af2daa8` |
 | `ONE-PAGER.md` | 2930 | `e003592bc10bd280` |
-| `README.md` | 10504 | `7ab85b8a8af1798d` |
+| `README.md` | 11244 | `fecf30ae11f7be59` |
+| `_scratch_fetch.log` | 97 | `2ef272e66d8a5f82` |
+| `_scratch_merge.log` | 1331 | `ed18dfc77dac439b` |
 | `01-literature/README.md` | 2255 | `0b9fd188b099beb3` |
 | `02-external-reports/Gemini_report1_2026-11-30_0.94-wall-analysis.md` | 9491 | `8caf46918cb9d0ea` |
 | `02-external-reports/Gemini_report2_2026-12-01_cert-zeros-followup.md` | 8965 | `21040f989422c692` |
-| `02-external-reports/README.md` | 1552 | `f81d76c61ac6f109` |
+| `02-external-reports/README.md` | 1615 | `ae6045a4cb1fac61` |
 | `02-external-reports/literature-review_2026-11-30_beyond-0.94-paths.md` | 7225 | `a3d8e9a0d95bc4c0` |
 | `03-internal-analysis/README.md` | 1187 | `c57ee99ab820812b` |
 | `03-internal-analysis/cert_how.md` | 38711 | `bb1a90f5d64a4d4f` |
@@ -29,7 +31,7 @@
 | `03-internal-analysis/historical-2026-11/certificate-route-2026-11-29.md` | 6276 | `5fc92ad5137d2f5e` |
 | `03-internal-analysis/historical-2026-11/certificate-verdict-2026-11-29.md` | 2568 | `430ac8202fecc47e` |
 | `03-internal-analysis/historical-2026-11/no-certificate-candidates-2026-11-30.md` | 5561 | `314faccd2364da3d` |
-| `04-mva-tests/README.md` | 2512 | `0daa18b7b3caa96d` |
+| `04-mva-tests/README.md` | 2747 | `ab8bbee21775a8d0` |
 | `04-mva-tests/cert_mva-2026-12-01/E0_modules.md` | 18446 | `72f8b0d1f0ebd512` |
 | `04-mva-tests/cert_mva-2026-12-01/E0_notes.md` | 8020 | `fac6b2035fe5ec25` |
 | `04-mva-tests/cert_mva-2026-12-01/E0_sieve_cert.md` | 11625 | `587488e29f6ddce5` |
@@ -111,12 +113,13 @@
 | `06-lean-assets/verified-imports-key-modules.txt` | 1628 | `2609b0926b7e521f` |
 | `06-lean-assets/verified-imports_2026-12-01.json` | 736964 | `9b71cabc30898d20` |
 | `06-lean-assets/wall-tasks-stats_2026-12-01.txt` | 19534 | `c3e4ecd7f2adfb60` |
-| `_inbox/README.md` | 1281 | `547370fad2bd94b9` |
-| `_inbox/2026-12-02_contributor_mertens-packed/README.md` | 6595 | `b672a8de35a3dc6b` |
-| `_inbox/2026-12-02_contributor_mertens-packed/src/PackBench.lean` | 467 | `412fe9f22ef4eac9` |
-| `_inbox/2026-12-02_contributor_mertens-packed/src/dirichlet-band.cpp` | 13638 | `94f3cb2fb61bf966` |
-| `_inbox/2026-12-02_contributor_mertens-packed/src/phase-fixed.cpp` | 7965 | `0b563a69e5b3bb1f` |
-| `_inbox/2026-12-02_contributor_mertens-packed/src/phase-packed-data.cpp` | 33006 | `4ae6a94a59cb043d` |
-| `_inbox/2026-12-02_contributor_mertens-packed/src/select-radii.mjs` | 7481 | `0b16ff6bd0255281` |
-| `_inbox/2026-12-02_contributor_mertens-packed/src/verify-radii.mjs` | 1784 | `a011355caac13474` |
-| `tools/make_manifest.py` | 1484 | `8f536bb02265886a` |
+| `07-contributions/README.md` | 1348 | `3bdf5e5cc49a9bc9` |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/README.md` | 6967 | `0cded20ac345fffc` |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/src/PackBench.lean` | 467 | `412fe9f22ef4eac9` |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/src/dirichlet-band.cpp` | 13638 | `94f3cb2fb61bf966` |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/src/phase-fixed.cpp` | 7965 | `0b563a69e5b3bb1f` |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/src/phase-packed-data.cpp` | 33006 | `4ae6a94a59cb043d` |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/src/select-radii.mjs` | 7481 | `0b16ff6bd0255281` |
+| `07-contributions/2026-12-02_feng-ruijie_mertens-one-sided-packed/src/verify-radii.mjs` | 1784 | `a011355caac13474` |
+| `_inbox/README.md` | 1362 | `f572e42426a2847d` |
+| `tools/make_manifest.py` | 3005 | `00276174270baa2e` |
